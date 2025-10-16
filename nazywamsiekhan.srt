@@ -1,0 +1,1490 @@
+{3314}{3443}San Francisco, Listopad 2007
+{4088}{4172}TRASA WIZYT PREZYDENTA BUSH'A
+{4238}{4358}NAZYWAM SIÊ KHAN
+{4449}{4551}T³umaczenie: Mat166, Jucha, Kikimora + ggrzesiu (pocz¹tek)|Korekta: Gran_Torino
+{4609}{4736}Pasa¿erowie udaj¹cy do Londynu.|Prosimy udaæ siê do bramy 102.
+{4857}{4954}Dobry wieczór, poproszê paszport.|Dziêkujê.
+{4963}{4992}Gotowe.
+{5532}{5666}Proszê pañski paszport.|Wszystko w porz¹dku.
+{5695}{5755}Pañski p³aszcz.
+{5759}{5832}Prosimy przygotowaæ dokumenty i paszport.
+{5857}{5940}Zdejmijcie buty.|Wyjmijcie paski, telefony...
+{5944}{6012}...laptopy do kontroli.
+{6016}{6122}Pañski p³aszcz, buty.|W porz¹dku, dziêkujemy.
+{6148}{6234}Proszê zdejmowaæ kurtki i p³aszcze w przebieralni.
+{6395}{6486}Proszê przygotowaæ dokumenty i paszport.
+{7302}{7360}Pozwoli Pan ze mn¹?
+{7427}{7483}Pójdzie Pan ze mn¹?
+{8184}{8255}Rêce za g³owê.|Odwróæ siê.
+{8269}{8329}Otwórz usta.
+{8566}{8636}Rozpoznany autyzm.
+{8675}{8716}¯adnych ³adunków, George?
+{8753}{8828}¯adnych kabli, jest czysty.
+{8860}{8938}Panie Khan, skoñczyliœmy.
+{8985}{9037}Mo¿esz odejœæ.
+{9057}{9100}Proszê spakowaæ baga¿e.
+{9104}{9134}Nie zd¹¿y³em na samolot,
+{9138}{9210}to by³ dziœ ostatni do Washingtonu..
+{9214}{9261}Mój samolot odlecia³,
+{9266}{9397}A nastêpny bêdzie za 7 godzin i 5 minut,
+{9418}{9576}Samolot nazywa siê United 59 i odlatuje o 6:10|Bilet kosztuje 3.66 dolarów. Nie mam du¿o pieniêdzy.
+{9614}{9728}Teraz bêdê musia³ z³apaæ busa do|Washingtonu.
+{9748}{9816}Po co jedziesz do Waszyngtonu?
+{9820}{9940}Chcê siê spotkaæ z prezydentem Stanów Zjednoczonych.
+{9967}{10030}Po co?|To twój przyjaciel?
+{10034}{10113}O nie, nie jest moim przyjacielem.
+{10117}{10182}Chcê siê z nim zobaczyæ.
+{10187}{10223}Ach tak...|- Tak.
+{10261}{10323}Przeka¿ te¿ coœ ode mnie.|- Ok.
+{10364}{10462}Powiedz mu "jak siê masz".|- Jak siê masz...
+{10633}{10678}Jay Marshal.
+{10686}{10716}Jhon...|- Jhon.
+{10720}{10821}John Marshal.|Chce przekazaæ "jak siê masz"
+{10956}{11037}Ale muszê mu przekazaæ najpierw moj¹ wiadomoœæ.|- Tak?
+{11043}{11086}Oh tak? Co jest?
+{11090}{11118}Wiesz gdzie jest Osama?
+{11122}{11231}O, nie, nie, nie, nie. Nie.|To nie jest moja wiadomoœæ. Nie, nie, nie.
+{11242}{11302}Co mu chcesz przekazaæ panie Khan?
+{11328}{11381}Muszê mu powiedzieæ...
+{11412}{11490}Nazywam siê Khan i nie jestem terroryst¹.
+{12896}{12966}Niech Bóg b³ogos³awi ten list,
+{12971}{13021}W ksi¹¿ce "Ró¿ne umys³y" napisane jest, ¿e...
+{13025}{13107}ludzie którzy nas lubi¹|nie potrafi¹ wyraziæ swoich emocji,
+{13111}{13181}ale mo¿emy ³atwo je napisaæ.
+{13186}{13256}Mogê to pisaæ milion razy na tysi¹cach kartek.
+{13260}{13300}Kocham ciê Mandira,
+{13304}{13414}Nie mog³em tego wyraziæ i|dlatego jesteœ na mnie z³a.
+{13419}{13440}Powiedzia³em ci,
+{13445}{13549}¿e spotkam siê z prezydentem i próbujê.
+{13554}{13655}Gdy tylko bêdê mia³ czas,|napiszê ci to,
+{13659}{13714}czego nie powiedzia³em.
+{13718}{13817}I znów mnie pokochasz.
+{13986}{14044}Mój ojciec Dilawar Amanullah Khan,
+{14049}{14127}pracowa³ w warsztacie.
+{14131}{14163}Zabiera³ mnie ze sob¹,
+{14167}{14247}i odstawia³ na wysypisko.
+{14252}{14341}Wiedzia³em jak zreperowaæ zepsute rzeczy,
+{14345}{14458}Ale gdy mój ojciec siê pomyli³,|nie mog³em naprawiæ.
+{14463}{14575}To nie jest lampa twojego ojca.|IdŸ do domu.
+{15374}{15439}Przemok³eœ.
+{15443}{15531}Abdul powiedzia³ mi, ¿ebym naprawia³ ten z³om.
+{15632}{15684}Abdul ci tak powiedzia³?
+{15688}{15788}Poka¿e ci jak to zrobiæ.
+{16172}{16247}Przytul mnie.
+{16384}{16458}Moja matka Razia,
+{16506}{16572}nale¿a³a do Jalalpur U.P.
+{16576}{16637}By³a krawcow¹.
+{16641}{16738}¯aden lekarz nie|zna³ powodu mojej choroby.
+{16742}{16819}Ale moja mama nie musia³a tego wiedzieæ.
+{16823}{16950}Nie wiem jak ona mog³a mnie zozumieæ,|ca³kiem jak ty.
+{17053}{17107}G³upcy! Wszyscy!!
+{17111}{17172}Ka¿dy z nich powinien|dostaæ kulkê!
+{17176}{17216}Nawet nie oszczêdzaj¹ naszych kobiet!
+{17220}{17284}Psy! £obuzy! Idioci!
+{17288}{17326}Jesteœ ch³opie ze mn¹?
+{17330}{17372}£obuzy. Wszyscy.
+{17376}{17443}Ka¿dy z nich powinien|dostaæ kulkê!
+{17505}{17556}Mówi³am, ¿ebyœ nie wychodzi³.
+{17560}{17601}Teraz coœ zjedz.
+{17605}{17724}Oni wszyscy to dranie,|powinno siê ich powystrzelaæ.
+{17789}{17854}Co powiedzia³eœ?
+{17859}{17938}Gdzie to s³ysza³eœ?
+{18089}{18139}Spójrz.
+{18143}{18184}To...
+{18188}{18262}- To ty Rizwan,|- Kto?
+{18266}{18313}- Rizwan!|- Tak.
+{18318}{18391}On jest t¹ osob¹,
+{18396}{18478}która nosi kij i ciê bije.
+{18482}{18548}To Ÿle.
+{18555}{18627}To jesteœ ty Rizwan.
+{18632}{18713}A on jest t¹ osob¹,
+{18722}{18762}która trzyma lizaka.
+{18767}{18882}- I daje ci go.|- Lizak jest s³odki.
+{18895}{18917}Teraz popatrz.
+{18922}{19035}A teraz powiedz mi, który z nich|to Hindus, a który Muzu³manin.
+{19113}{19193}Wygl¹daj¹ tak samo.
+{19240}{19299}Zapamiêtaj jedno.
+{19304}{19405}Na tym œwiecie s¹ tylko dwa rodzaje ludzi.
+{19409}{19499}Dobrzy ludzie, którzy robi¹ dobre rzeczy,
+{19504}{19579}i Ÿli, którzy robi¹ z³e rzeczy.
+{19584}{19661}To jedyna ró¿nica miêdzy ludŸmi.
+{19665}{19735}Tylko to.
+{19799}{19887}Dobrzy ludzie i Ÿli ludzie.
+{19901}{19945}Nic innego ich nie ró¿ni.
+{19949}{20042}Tej lekcji nie ucz¹ w ¿adnej szkole.
+{20046}{20133}Przynajmniej nie w mojej.
+{20462}{20557}Tak, to dom mistrza Vadia.
+{20661}{20748}Rizzu!|Co ty robisz?
+{20895}{20956}Idê!
+{20979}{21078}Nazywam siê Razia,|a to mój syn Rizwan.
+{21083}{21164}S³ysza³am, ¿e jest pan|wykszta³conym cz³owiekiem.
+{21168}{21249}Masz wiele stopni naukowych.
+{21293}{21367}Ludzie mówi¹, ¿e nic pan nie robi.
+{21371}{21448}To dobrze.
+{21531}{21593}Rizwan jest bardzo inteligentny.
+{21598}{21632}Dlatego pomyœla³am,
+{21636}{21706}¿e móg³by go pan uczyæ u siebie.
+{21711}{21807}I dobrze wykorzysta pan swój czas.|Co za nonsens.
+{21845}{21895}Mówiê prawdê.
+{21899}{21992}Mój Rizwan jest bardzo inteligentny.
+{22000}{22073}Porozmawiaj z nim po angielsku.
+{22077}{22111}Powiedz coœ po angielsku.
+{22115}{22148}Wadia. Wadia.
+{22162}{22243}Wadia rodzina Parsi|pocz¹tkowo mieszkali w Surat.
+{22247}{22383}Launji Narsolaunji Wadia zaczê³a|budowaæ dynastiê w 1736.
+{22387}{22456}Gdy dosta³ kontrakt z|"British East lndia Company"..
+{22460}{22510}..na budowê doków|i statków w Bombaju.
+{22537}{22582}Wadia. Wadia.
+{22617}{22668}Autostrad¹ cz³owiek jeŸdzi³ konno..
+{22672}{22761}..podje¿d¿aj¹c do drzwi gospody.
+{22770}{22915}Autostrad¹ cz³owiek jeŸdzi³ konno|podje¿d¿aj¹c do drzwi gospody.
+{22961}{23160}Mamo. Jestem g³odny.|ChodŸmy. Jestem g³odny.
+{23164}{23259}Mama mówi³a, ¿e pan Vadia|jest dobrym cz³owiekiem.
+{23263}{23353}Dobrzy ludzie zawsze robi¹ dobre rzeczy.
+{23358}{23422}Mistrz Vadia nauczy³ mnie wielu rzeczy.
+{23427}{23507}O ksi¹¿kach i ¿yciu.
+{23597}{23630}Rizwan!
+{23634}{23708}Nie chodŸ tu.
+{23738}{23796}IdŸ st¹d!
+{24218}{24332}Rizwan! Co ty robisz?|Kaza³em ci iœæ do domu.
+{24525}{24557}Dobrze.
+{24561}{24608}Wypompowujesz wodê.
+{24612}{24685}Jesteœ niezwyk³y. Geniusz. Geniusz.
+{24709}{24777}On jest moim uczniem. Mój uczeñ.
+{25166}{25208}Wszystko naprawia?
+{25212}{25254}Wiesz o panu Wadia?
+{25258}{25372}Mój Rizu dokona³|cudu w pobli¿u domu.
+{25376}{25410}By³o wype³nione wod¹.|- Mamo!
+{25414}{25441}Chwilkê!
+{25445}{25471}Woda by³a a¿ tutaj.
+{25475}{25520}Rizu poprawi³ kilka rzeczy w silniku.
+{25524}{25550}Chwilkê!
+{25554}{25604}Umieœci³ silnik w wodzie,|i wody nie by³o!
+{25608}{25694}Widzia³am na w³asne oczy.
+{25843}{25905}Wygra³eœ puchar.
+{25909}{25993}Jestem bardzo szczêœliwa.
+{26059}{26120}Rizwan te¿ siê cieszy.
+{26125}{26182}Ty te¿ powinieneœ.
+{26186}{26277}Przecie¿ to twój brat.
+{26622}{26687}Zakir mia³ szczêœcie.
+{26691}{26758}Móg³ p³akaæ.
+{26894}{26976}Zakir o niczym nie zapomnia³eœ.
+{27007}{27046}Bêdê têskni³a.
+{27050}{27185}Jeœli spêdzisz trochê czasu|z moim bratem to nie bêdziesz têskniæ.
+{27300}{27396}Gdy Zakir skoñczy³ 18 lat.|Wyjecha³ do Ameryki.
+{27401}{27510}Dosta³ stypendium na|uniwersytecie w Michigan.
+{27555}{27641}Strasznie siê czu³em, gdy wyje¿d¿a³.
+{27645}{27717}Ale nie powiedzia³em mu tego.
+{27721}{27789}Po kilku dniach uzale¿ni³em siê,
+{27794}{27836}od jego nieobecnoœci.
+{27841}{27915}Mamo!|Haseena uczy na uniwersytecie.
+{27920}{28009}Ona nie mo¿e przyjechaæ i zostawiæ|wszystkiego w po³owie roku.
+{28013}{28086}Po œlubie.
+{28131}{28203}Jeszcze jej nie widzia³am.
+{28208}{28267}PrzyjedŸ!
+{28313}{28336}Mamo! Nie martw siê.
+{28340}{28402}Za kilka dni skoñczy siê twoja imigracja,
+{28406}{28499}wtedy zostaniesz z nami.
+{28535}{28623}Nie mogê zostawiæ Rizwana samego.
+{28654}{28693}Wiem.
+{28697}{28797}On te¿ przyjedzie.
+{28802}{28898}Roz³¹czam siê, zadzwoniê póŸniej.
+{29536}{29579}Powinnaœ siê po³o¿yæ.
+{29583}{29661}Poczujesz siê lepiej.
+{29709}{29771}Nic mi nie jest.
+{29775}{29852}Têsknie za Zakirem.
+{29857}{29906}Jego uœmiechem.
+{29911}{29976}Jego z³oœci¹.
+{31211}{31284}Te dwie minuty dotyczy³y tylko 6 miesiêcy,
+{31289}{31368}4 dni i 17 godzin.
+{31632}{31744}Œmieræ mamy spowodowa³ Conjuste|Cardio Mayopathy.
+{31749}{31856}Jej serce by³o wiêksze ni¿ normalne.
+{32105}{32160}Przed œmierci¹ obieca³em mamie,
+{32165}{32279}¿e te¿ bêdê ¿y³ szczêœliwie jak Zakir.
+{32307}{32394}Te¿ pojadê do Ameryki.
+{32729}{32799}I wtedy przyby³em tutaj,
+{32804}{32907}do twojego ulubionego miasta,|San Francisco.
+{33781}{33816}Jak siê czujesz?
+{33929}{34019}Mam nadziejê, ¿e mia³eœ|przyjemn¹ podró¿.
+{34185}{34247}¯ona Zakira,|Haseena.
+{34251}{34313}Nale¿a³a do Brooklynu.
+{34318}{34415}Wyk³ada³a psychologiê na uniwersytecie.
+{34419}{34506}Jako pierwsza wykry³a,
+{34742}{34836}¿e mam syndrom Aspergera.
+{34862}{34957}Strach przed nowymi miejscami i osobami.
+{35030}{35140}Moj¹ nienawiœæ do ¿ó³tego|koloru i g³oœnych dŸwiêków.
+{35185}{35263}To co odró¿nia³o mnie od wszystkich,
+{35269}{35347}zawiera³o siê w dwóch s³owach,
+{35351}{35431}syndrom Aspergera.
+{35475}{35536}WeŸ to, jeœli bêdziesz przez to patrzy³,
+{35540}{35611}to poczujesz siê, jakbyœ ogl¹da³ telewizjê.
+{35615}{35716}Wtedy nie bêdziesz siê ba³|nowych miejsc i osób.
+{35720}{35823}Wciœnij ten przycisk i ogl¹daj.
+{35951}{36037}Zabra³am go do stowarzyszenia.
+{36106}{36153}Pani Denim wierzy w to,
+{36157}{36244}¿e on jest lepszy od innych.
+{36248}{36344}Mo¿e wyraziæ swoj¹ mi³oœæ.
+{36361}{36456}To dziêki twojej mamie.
+{36635}{36725}To nasze biuro, chodŸ i rozejrzyj siê.
+{36730}{36794}Co ty robisz?|ChodŸ.
+{36800}{36869}Gdy przyby³em do Ameryki|nie mia³em nic.
+{36875}{36932}A teraz sam zobacz.
+{36938}{37025}Jestem najwiêkszym dealerem|produktów Mehnaz.
+{37031}{37110}Dlaczego?|Bo to jest Ameryka.
+{37114}{37182}Im ciê¿ej pracujesz,|tym wiêcej osi¹gasz.
+{37188}{37250}Amerykanie bardzo ciê¿ko pracuj¹.
+{37255}{37325}- Ameryka!|- ChodŸ!
+{37463}{37550}To nasze produkty i szczegó³y.
+{37555}{37606}Zobacz adresy i nazwy wszystkich salonów.
+{37611}{37674}Pojedziesz tam i to sprzedasz, rozumiesz?
+{37679}{37756}- Nie!|- Wkrótce zrozumiesz.
+{37893}{37947}Mehnaz zio³owe produkty urody.
+{37951}{37992}Mehnaz..
+{38035}{38177}Woda ró¿ana|czyœci i wyjaœnia twoj¹ skórê..
+{38181}{38273}..i b³yszczy jak u panny m³odej.
+{38296}{38362}Panna m³oda.
+{38458}{38571}Mehnaz Zio³owe Produkty kosmetyczne.|Wszystkie.
+{38575}{38698}Mehnaz Zio³owe Produkty kosmetyczne|sprawi¹, ¿e bêdziesz jak panna m³oda.
+{38702}{38745}Jestem rozwiedziona.
+{38758}{38831}Nie mam nic dla rozwiedzionych.
+{38837}{38879}Na pryszcz krem nie pomo¿e.
+{38883}{38965}Trzeba oczyœciæ twarz,|i system.
+{38969}{39036}Myœlê, ¿e|wystarczy przyjaciel.
+{39040}{39102}Oh, nie, nie. Ty nie|potrzebujesz przyjaciela.
+{39106}{39183}Chcesz tego Jamal Gota.
+{39188}{39225}Indyjski œrodek przeczyszczaj¹cy.
+{39248}{39329}Napisano, ¿e produkt|dotrze do Ciebie w ci¹gu siedmiu dni.
+{39333}{39359}K³amstwo.
+{39363}{39418}Dostaniesz w dziesiêæ dni.
+{41031}{41088}Rusz siê!
+{41277}{41318}ChodŸ! ZejdŸ!
+{41363}{41420}ChodŸ. ZejdŸ z|drogi, denerwujesz siê.
+{41450}{41477}Nie, nie, nie.
+{41549}{41582}Wynoœ siê st¹d. ChodŸ.
+{41586}{41613}Hej, ch³opaki, zostawcie go w spokoju.
+{41617}{41641}Stój.
+{41645}{41697}Stój, w porz¹dku? IdŸcie.
+{41701}{41735}IdŸcie, proszê.
+{41796}{41830}Dobrze siê czujesz?
+{41868}{41926}Boisz siê?|Ok.
+{41956}{42025}Strach to normalna rzecz,
+{42031}{42077}ale niech nie bêdzie tak du¿y,
+{42081}{42181}¿eby przeszkodza³ ci iœæ dalej.
+{43213}{43312}Jestem kierowniczk¹,|mogê w czymœ pomóc?
+{43374}{43457}Chyba mnie rozpozna³eœ.|By³am miss Indii.
+{43681}{43727}Jesteœ stara.
+{43732}{43839}Mog³aœ byæ Miss Indii|zanim siê jeszcze urodzi³em.
+{43969}{44031}Psycholodzy maj¹ teoriê.
+{44038}{44063}Wed³ug niej,
+{44069}{44200}z powodu kilku specjalnych rzeczy|serce zaczyna biæ szybciej.
+{44333}{44382}Dla mnie by³a to Mandira.
+{44388}{44500}Przez ten œmiech|zawszê bêdê siê uœmiecha³.
+{44575}{44663}Wiêc przyszed³eœ.|Chcesz siê obci¹æ?
+{44832}{44900}Nazywam siê Rizwan Khan, Khan.
+{44907}{44947}Khan!
+{44951}{45016}Mogê wydawaæ siê dziwny,
+{45020}{45119}bo mam syndrom Aspergera.
+{45181}{45294}Ale to, ¿e go mam nie znaczy, ¿e jestem wariatem.
+{45300}{45382}Jestem bardzo inteligentny.
+{45444}{45501}Nie rozumiem kilku rzeczy,
+{45507}{45582}jak przychodzê do kogoœ do domu,|to mówi¹ wejdŸ Rizwan,
+{45588}{45650}czuj siê jak u siebie w domu.|Ale jak ja mam to zrobiæ,
+{45657}{45698}jeœli to nie mój dom.
+{45702}{45788}Ludzie coœ mówi¹, a myœl¹ co innego.
+{45794}{45884}Mama mówi³a mi ¿e s¹ dwa|rodzaje ludzi, dobrzy i Ÿli.
+{45888}{45957}Ja jestem dobry,
+{45963}{46013}robiê dobre rzeczy.
+{46019}{46083}Przyszed³em tu, ¿eby sprzedaæ produkty|Mehnaz Herbal Beauty.
+{46088}{46163}Nie wiem jak to siê robi,|ale mój brat Zakir powiedzia³,
+{46169}{46213}¿e tylko to mogê robiæ.
+{46219}{46300}Mehnaz Herbal Beauty to œwietne produkty.
+{46306}{46357}Wypróbowa³em je na sobie.
+{46363}{46456}Dlatego mam b³yszcz¹c¹ skórê.
+{46851}{46926}Po których bêdê wygl¹da³a ³adniej?
+{46931}{47032}Od tego nie wy³adniejesz.
+{47063}{47138}Dziêki nim bêdziesz mia³a b³yszcz¹c¹ skórê.
+{47144}{47232}Nie bêdziesz ³adniejsza.
+{47308}{47382}- Ile masz tych produktów?|- 22.
+{47388}{47441}- Daj mi po 6 z ka¿dego.|- Nie, nie!
+{47445}{47551}Data wa¿noœci ka¿dego koñczy|siê po 3 miesi¹cach.
+{47688}{47758}Nazwa?|- Mehnaz Herbal Beauty..
+{47813}{47881}Twoje imiê?
+{47888}{47976}- Rizwan Khan!|- Jestem Mandira.
+{50263}{50317}Ten wœciek³y ró¿|nie jest za bardzo krzykliwy?
+{50321}{50373}Nie! Wygl¹da piêknie!
+{50377}{50409}Ró¿owy to twój kolor.
+{50413}{50439}Naprawdê?|- Tak.
+{50443}{50470}Zgadzasz siê.
+{50580}{50638}Salam maleikum. Salam maleikum.
+{50642}{50701}Czeœæ. Mi³y kolor.
+{50705}{50769}O tak. Ró¿owy to mój kolor.
+{50780}{50833}Oh nie, nie, nie. Nie u¿ywaj komórki.|Nie u¿ywaj komórki?
+{50837}{50857}Dlaczego?
+{50861}{50895}Poniewa¿ pszczo³y zdychaj¹ przez komórkê.
+{50899}{50920}Kto?!
+{50924}{50944}Pszczo³y. Pszczo³y. Pszczo³y.
+{50948}{51035}Przez komórkê pszczo³y|gubi¹ drogê do domu i gin¹.
+{51039}{51073}Umieraj¹. Umieraj¹.
+{51077}{51101}To nie jest dobre.
+{51105}{51134}Albert Einstein powiedzia³..
+{51138}{51184}Albert Einstein powiedzia³.
+{51188}{51201}Podobno powiedzia³ ¿e..
+{51205}{51258}..jeœli wszystkie pszczo³y|na œwiecie wygin¹..
+{51262}{51308}Dok³adnie po czterech latach|wszyscy ludzie umr¹.
+{51312}{51332}To prawda. To prawda.
+{51336}{51388}Wszyscy ludzie umr¹. Wszyscy ludzie umr¹.
+{51392}{51472}Oh nie. Komórka nie. Wszyscy|ludzie umr¹, co bêdzie ze mn¹?
+{51476}{51513}Jesteœ z³a.
+{51517}{51609}Ten krem do pielêgnacji cia³a|od¿ywczy balsam..
+{51613}{51693}..zawiera Aloe Vera,|Calamine i Olej jojoba..
+{51697}{51798}..przywraca|pH skóry.
+{51849}{51917}PH to algorytm|aktywnoœci jonów wodorowych..
+{51921}{51957}..w roztworze..
+{51961}{52020}..który mówi, czy jest|kwaœna lub zasadowa.
+{52024}{52073}Eksponent z|jonu wodoru jest bardzo wysoki.
+{52077}{52110}..to nie jest praktyczny pomiar.
+{52114}{52225}To nie jest absolutne,|to tylko wzglêdne,
+{52290}{52408}W zasadzie to znaczy..|krem jest bardzo fajny.
+{52424}{52467}Ok.|- Ok.
+{52517}{52588}Wezmê.|- Ok.
+{53810}{53909}Uczê siê od roku a potem|mam kurs z LA.
+{53913}{53959}Znaczy.. Ale chcê to robiæ.
+{53963}{54000}Myœlê, ¿e szko³a jest bardzo wa¿na.
+{54004}{54034}Jak mo¿na ci¹æ|cudze w³osy?
+{54038}{54070}Przyjecha³am tutaj.
+{54074}{54099}A Ty?
+{54103}{54151}Mówi³aœ coœ?
+{54164}{54209}Myœlê, ¿e im wiêcej wiemy,|wiêcej mo¿emy zrobiæ.
+{54213}{54268}..W³osy|trochê, cienkie..
+{54272}{54326}Chcê obci¹æ|w³osy, Mandira.
+{54345}{54393}Tak. Wiem, Rizvan. Ale..
+{54397}{54454}Proszê, proszê. Proszê|obetnij mi w³osy. Proszê.
+{54458}{54489}Tak. Umrzesz, gdy|obetnê ci w³osy.
+{54493}{54553}Nie, nie, nie, nie. Umrê.|- Ale mo¿e póŸniej?
+{54557}{54596}Nie, umieraj.|Obetnij mi w³osy.
+{54600}{54649}Rizvan..|- Nie, teraz.
+{55609}{55661}I jak?
+{55665}{55700}WyjdŸ za mnie.
+{55725}{55766}WyjdŸ za mnie.
+{55771}{55807}Tak bardzo ci siê podobam?!
+{55824}{55853}Trzymaj siê. Chwilkê.
+{55857}{55882}WyjdŸ za mnie..|- Przepraszam.
+{55886}{55918}Halo?
+{55932}{55966}Sameer. Czeœæ.
+{55970}{55988}Do domu?
+{55992}{56031}W porz¹dku. W porz¹dku, idê.
+{56035}{56075}Bye. Kocham ciê.
+{56108}{56146}Sameer?
+{56188}{56248}Sameer! Sameer! Sam!
+{56252}{56307}ChodŸ. Proszê, pospiesz siê.|- ChodŸ!
+{56343}{56398}Szybko. ChodŸ! ChodŸ! ChodŸ!
+{56402}{56448}W³o¿y³aœ wszystko do plecaka?|- Tak.
+{56452}{56493}Projekt obozu letniego?|- Tak.
+{56497}{56530}Lunch.|- Tak.
+{56534}{56562}Korki?
+{56566}{56596}Zapomnia³am.
+{56600}{56671}Mamo, przestañ.|Zapomnia³aœ celowo.
+{56675}{56709}Czy musisz graæ w pi³kê?|To niebezpieczne.
+{56713}{56737}Co, jeœli bêdzie bola³o?
+{56741}{56773}Co zrobisz jeœli bêdziesz ranny|mam biegaæ z tob¹?
+{56777}{56803}Nic siê nie stanie.
+{56807}{56849}Jestem tutaj. Ty Mamo!
+{56853}{56880}Mamo, przestañ byæ tak dramatyczna.
+{56884}{56916}Jesteœ dramatyczn¹ królow¹..
+{56920}{56950}Tak, jestem.
+{56954}{57045}W porz¹dku. Prawie.|Prawie. Prawie.
+{57049}{57068}Dziêki Bogu. Jesteœmy na czas.
+{57072}{57109}Ok. Pa, mamo.
+{57124}{57159}Gdzie uœcisk? Gdzie poca³unek?
+{57163}{57205}Przestañ, mamo. l Popsujesz mi reputacjê.
+{57209}{57234}Reputacja.
+{57238}{57271}Pa!|- Pa!
+{57275}{57357}Pa! Mó kochany.|Kochaj mnie a¿ do œmierci..
+{57362}{57390}Bye!
+{57451}{57503}O Bo¿e. Gówno.
+{57641}{57676}Hej, Rizvan. Czeœæ.
+{57683}{57717}Czeœæ.. Spotkanie handlowe?
+{57721}{57795}Rozwiod³aœ siê.
+{57830}{57909}Rodzice zaaran¿owali ci|ma³¿eñstwo gdy mia³aœ 19 lat.
+{57913}{57953}Przyjecha³aœ z mê¿em do Ameryki.
+{57957}{58025}Denerwowa³ ciê przez 3 lata,|póŸniej uciek³ do Australii z dziewczyn¹,
+{58035}{58108}du¿o czasu zajê³a mu ucieczka.
+{58112}{58243}Rozwiód³ siê z tob¹ i|nawet ci nie zap³aci³.
+{58247}{58296}Nie zadzwoni³ do ciebie ani raz w ci¹gu 4 lat.
+{58300}{58435}Nie odzywa³ siê do Sama|i nie wróci.
+{58472}{58543}Nie mogê powiedzieæ ostatniego s³owa.
+{58547}{58625}I tak ju¿ du¿o powiedzia³eœ.|Dziêkujê. O¿eñ siê ze mn¹..
+{60568}{60638}Nie dam ci.|Uwielbiam czekoladki i balony.
+{60697}{60756}Gdy tylko na nie patrzê, myœlê ¿e odlecê.
+{60760}{60873}Czerwony, niebieski, ró¿owy, zielony,|te kolory ci pasuj¹. ¯ó³ty, ¿ó³ty nie pasuje..
+{61248}{61298}Przepraszam, ¿e by³am z³a.
+{61305}{61435}Chcia³am o tym zapomnieæ,|a ty mi przypomnia³eœ.
+{61575}{61660}Wiêc go kochasz?|Nie, nie.. w porz¹dku.
+{61723}{61799}Ale jest mi smutno,|¿e Sam nigdy nie pozna ojca.
+{61807}{61887}Jeœli go nie kochasz, to wyjdŸ za mnie.
+{61895}{61938}Przestañ Ma³¿eñstwo to nie ¿art.
+{61948}{61982}- Nawet mnie nie znasz.|- Znam ciê bardzo dobrze.
+{61986}{62025}Dajesz owoce|bezdomnemu Rogerowi.
+{62029}{62082}Obcinasz w³osy. Robisz|dobre uczynki. Jesteœ dobra.
+{62086}{62118}Jesteœ w porz¹dku. - Wiesz,|to nie wystarczy.
+{62122}{62137}Tak. Tak. Mi wystarczy.
+{62141}{62150}WyjdŸ za mnie.
+{62154}{62221}Jest. - WyjdŸ za mnie..|- Och, Bo¿e. Zabije siê.
+{62225}{62268}WyjdŸ za mnie.. - Mam doœæ.. - Och, nie,|nie, nie, nie, nie. Nie zabijaj siê.
+{62272}{62301}Och, nie, nie zabijaj.
+{62305}{62361}Nie umieraj. Proszê, nie umieraj|- ¯artowa³am..
+{62365}{62411}Proszê nie umieraj.|- ¯artowa³am. - Proszê, nie umieraj.
+{62415}{62453}Odprê¿ siê, ¯artujê.|- Proszê.
+{62457}{62482}Rozumiesz.
+{62486}{62514}Mandira. Mandira.|- ¯artowa³am..
+{62518}{62546}Tramwaj1873.
+{62550}{62646}Pierwszy samochód|w San Francisco w 1873 roku.
+{62658}{62750}1873. - Wiesz, jesteœ œmieszny.|Jesteœ po prostu œmieszny.
+{62760}{62775}Znaczy...
+{62782}{62843}Zaci¹³eœ siê.
+{62848}{62912}Chcia³abym s³uchaæ|historii San Francisco.
+{62921}{62956}Nie chcê tego s³uchaæ.
+{62960}{63046}Wiem wszystko o tym mieœcie.
+{63050}{63173}Nie da siê wiedzieæ|wszystkiego o mieœcie.
+{63282}{63373}Jeœli poka¿esz mi,|jakieœ miejsce w tym mieœcie,
+{63382}{63500}- którego jeszcze nie widzia³am...|- To wyjdziesz za mnie.
+{63585}{63710}Ale na razie przestañ siê powtarzaæ.|O¿enisz siê ze mn¹..
+{63813}{63919}W 1873 pierwszy samochód|wjecha³ do San Francisco.
+{63923}{64000}W tym samym roku, zacz¹³|jeŸdziæ tramwaj w Kalkucie.
+{64009}{64110}- Wiedzia³eœ o tym?|- Nie, m¹dra jesteœ. - Wiem.
+{64224}{64274}- Mamo, odpuœæ.|- Chwila.
+{64278}{64309}Wrócê, dobrze? Dobrze..
+{64313}{64336}Tak. Za³atwiê to.
+{64340}{64403}Mrs. V, piêknie wygl¹dasz.|- Jesteœ najlepsza.
+{64407}{64468}Ale przychodzê|za czêsto do fryzjera.
+{64472}{64553}Proszê przyjmij moj¹ ofertê|i przenieœ siê do Banville.
+{64557}{64605}Jesteœ bardzo hojna,|pani V, ale.
+{64609}{64666}Shh.|Sara, mo¿esz mówiæ.
+{64670}{64703}Musisz siê przenieœæ, Mandira.
+{64707}{64752}Bêdziemy s¹siadkami.|Bêdzie fajnie.
+{64758}{64810}Pani V, nie wiem..|- Mamo, daj spokój.
+{64814}{64841}Dobrze. Zaraz wracam..
+{64845}{64892}Daj mi chwilkê. Sam..|- Nie martw siê, babci¹. Ona siê rusza.
+{64896}{64926}Bo¿e, doprowadzasz mnie do sza³u.|- Mamo!
+{64930}{64950}Tak. Tak. Co to jest?
+{64954}{64989}Mamo. Musimy iœæ.|- Gdzie?
+{64993}{65054}Ty nie pamiêtasz? Muzeum Discovery.
+{65058}{65105}O, mój Bo¿e. Przykro mi.|Sam, zapomnia³am.
+{65109}{65132}To nie fair.|- Pamiêtasz.
+{65136}{65163}Zawsze zapominasz.
+{65186}{65323}Zrobi³em listê wszystkich miejsc,|których jeszcze nie widzia³aœ. Zamknijcie siê.
+{65513}{65572}PóŸniej siê tym zajmiemy,|na razie musisz coœ dla mnie zrobiæ.
+{65576}{65686}Zabierzesz Sama do Muzeum Discovery?|Nie. Proszê.. Nie proœ. Dla mnie..
+{65861}{65939}Dobra, zabiorê go.|ChodŸmy Sam.
+{65998}{66098}Uwa¿ajcie i nie puszczaj jego rêki.
+{66107}{66186}Nie mojej rêki tylko jego.|Proszê, robiê to dla ciebie.. Sam
+{66326}{66363}Co ty robisz?
+{66372}{66419}Twoja mama kaza³a mi|nie puszczaæ twojej rêki.
+{66423}{66495}Mama to wariatka.
+{66873}{66944}- Co to za gra?|- Nie widzisz? To puzzle.
+{66948}{67000}Ukryte s¹ nazwy zwierz¹t.
+{67009}{67064}Ta dru¿yna, która odgadnie najwiêcej,
+{67073}{67164}wygra i dostanie nagrodê.
+{67173}{67260}Gra³em w to ostatnio z mam¹,|ale przegraliœmy. G³upia gra..
+{67264}{67345}Kto jest na tyle odwa¿ny, aby|wygraæ nagrodê?
+{67763}{67793}Mama wariatka!
+{67797}{67887}Kto jest chêtny|i chce wygraæ wspania³e nagrody?
+{67891}{67950}Oh przera¿aj¹ce. Mamy chêtnych zespo³u C.
+{67954}{68028}Dobra, krok do przodu|i zaczynamy grê.
+{68032}{68114}Co robisz? Nie, nie, nie,|to ¿enuj¹ce. - Nie dotykaj.
+{68118}{68134}Proszê! Stracimy.|- Nie dotykaj.
+{68138}{68157}Nie..
+{68161}{68291}Dobra, na trzy.|Raz, dwa, trzy.
+{68295}{68371}Flaming, szympans,|tarantula, bocian, pingwin..
+{68375}{68421}...mors, dzik, ¿yrafa,|waleñ, niedŸwiedŸ polarny..
+{68425}{68534}...antylopa, kormoran, orangutan,|gazela, pelikan..
+{68538}{68615}..hipopotam, je¿ozwierz,|³abêdŸ, lis
+{68623}{68697}I... ma³pa
+{68780}{68810}Ma³pa.
+{68886}{68959}Chyba mamy zwyciêzcê. Zespó³ C.
+{68972}{69028}ChodŸ, chodŸ|i odbierz nagrodê.
+{69037}{69071}Proszê bardzo. Gratulacje.
+{69075}{69128}To dla zespo³u C.
+{69184}{69228}Mamo! Mamo! Wygraliœmy.
+{69246}{69309}Oh ³a³. Przytulasz mnie, synu?|To niebywa³e.
+{69313}{69333}Co wygra³eœ?
+{69337}{69393}Tutaj! Wygraliœmy dziêki panu Kan.
+{69397}{69482}O nie, nie, nie, nie.|Nazywam siê nie Kan, Khan.
+{69486}{69521}To, co powiedzia³em.. l Kan.
+{69525}{69641}Nie, nie, Kan. Z akcentem|Khan. Khan.
+{69668}{69796}Z akcentem.|Akcent. Khan.
+{69800}{69848}Ok. Ok. Ok.|Czas iœæ. Ju¿ czas.
+{69852}{69881}Czas.|- Khan.
+{69885}{69915}Dobrze Dobrze?|- Khan.
+{69934}{70059}Czy chcesz mi pokazaæ jakieœ miejsca? Khan.
+{70874}{70914}Gdy siê rozwiod³am,
+{70924}{70996}mia³am dopiero 22 lata.
+{71024}{71083}I nie mia³am nic.
+{71087}{71120}Ani pieniêdzy,
+{71124}{71183}ani wsparcia rodziców.
+{71187}{71287}Nawet domu.
+{71309}{71385}Mia³am tylko Sama.
+{71389}{71474}Nie wiedzia³am co dalej.
+{71483}{71563}Sz³am i myœla³am.
+{71574}{71625}D³ugo sz³am.
+{71634}{71712}I zatrzyma³am siê tutaj.
+{71762}{71833}Nie mia³am innego wyboru.
+{71837}{71912}Wiêc siê obróci³am.
+{71937}{72025}Zobaczy³am ca³e miasto,
+{72037}{72138}tak jakby zatrzyma³o|siê dla mnie na chwilê.
+{72164}{72237}I zdecydowa³am.
+{73627}{73733}Za miesi¹c przenosimy siê|z Samem do Bandville.
+{73737}{73839}Otworzê tam w³asny salon.
+{73900}{73959}Zabierz mnie ze sob¹.
+{73963}{74013}Jestem chudy, nie zajmê du¿o miejsca.
+{74023}{74148}I bêdê opiekowa³ siê Samem.|Nigdy nie puszczê jego rêki.
+{74312}{74396}Robi siê póŸno.
+{74521}{74625}I przy okazji, juz tu by³am.
+{74735}{74813}Bojê siê o wiele rzeczy.
+{74823}{74913}Ale najbardziej bojê siê straciæ ciebie.
+{75150}{75212}Tamtego dnia siê ba³em.
+{75222}{75300}Dziœ te¿ siê bojê.
+{75674}{75783}- Czy jest gdzieœ w okolicy inny motel?|- Jesteœ hindusem.
+{75787}{75860}Dziœ jest sobota.
+{75864}{75960}Œwie¿o upieczone ma³¿eñstwo|zarezerwowa³o wszystkie pokoje.
+{75964}{76064}Wszyscy ¿eni¹ siê tu w sobotê.
+{76100}{76150}Jedno dniowe ma³¿eñstwo.
+{76161}{76212}Nie martw siê, mo¿esz|przenocowaæ u mnie w pokoju.
+{76223}{76238}Mam kana³y porno.
+{76242}{76273}Kana³ porno?
+{76277}{76341}Niestosowny i ha³aœliwy kana³.
+{76345}{76408}Niestosowny? Ha³aœliwy?
+{76426}{76455}Na pod³ogê! Na pod³ogê!
+{76459}{76513}Ty g³upcze. Ty idioto!
+{76517}{76592}Spalê was|twoj¹ skórê, ty idioto!
+{76633}{76682}Szelma! Szelma!
+{76688}{76728}To wszystko przez muzu³manów.
+{76732}{76799}Kilka lat temu rozwalili World Trade Center.
+{76803}{76839}A teraz musimy to znosiæ.
+{76843}{76918}Oni wywo³uj¹ jihad (œwiêta wojna),|a my musimy znosiæ za to konsekwencje.
+{76922}{77011}Wy bia³e wieœniaki?|Wy œlepe os³y!
+{77015}{77080}Czy nie ma ¿adnej ró¿nicy miêdzy|Indyjskim Gandyzmem..
+{77084}{77157}..a silnymi Muzu³manami?
+{77161}{77201}Pokazaæ wam?!
+{77207}{77289}Dam tu tabliczkê:|Muzu³manom wstêp zabroniony!
+{77295}{77351}To czwarta szyba|rozbita przez ³otrów!
+{77355}{77474}Nie martw siê, bracie..|Tam jest niebezpieczne
+{77478}{77565}S³uchaj.. wracaj!|Jak siê nazywasz?
+{77593}{77671}Nazywam siê Khan, i|nie jestem terroryst¹.
+{77834}{77874}Dziêkujê.
+{78004}{78048}Têskniê za tob¹ Mandira.
+{78089}{78196}Wiem, ¿e nie mogê wróciæ|jeœli nie spotkam siê z prezydentem.
+{78200}{78259}Nie spotka³em go w Washingtonie.
+{78263}{78321}Teraz wyruszam do Santa Fe.
+{78325}{78400}Mo¿na osi¹gn¹æ wszystko jeœli siê chce.
+{78410}{78459}Tak jak znalaz³em to miejsce,
+{78463}{78527}tamtego dnia...
+{78693}{78714}Gdzieœ ty by³ ca³y dzieñ?
+{78718}{78743}Martwi³am siê o ciebie.
+{78747}{78775}Mog³eœ do mnie zadzwoniæ.
+{78779}{78814}Ale nie, nie.
+{78818}{78870}Komórki s¹ szkodliwe dla pszczó³.|- Teraz.
+{78874}{78904}Co?
+{78932}{78986}Czekaj. Powiedz mi,|gdzie idziemy?
+{78990}{79063}Nie jestem dobrze ubrana.|Nawet nie mam butów.
+{79309}{79375}Tutaj. Jest zamkniête.
+{79379}{79413}Gdzie?
+{79699}{79742}Co znaczy "chwila"?
+{79754}{79783}Chwila,
+{79787}{79834}Cicho, Mandira. Spokojnie.|- Dobra.
+{79838}{79885}Cicho, Mandira. Cicho, cicho.|- Dobra.
+{79889}{79933}Cicho.|- Dobra.
+{79943}{79994}Mia³em czas szeœæ dni.
+{79998}{80013}Chwila,
+{80017}{80029}Zamknij oczy.
+{80033}{80063}Zamknij oczy.|- Dobra.
+{80067}{80088}Nie, nie, nie, nie.|- Dobra.
+{80092}{80128}Zamknij oczy. Dobrze.
+{80132}{80241}Dobrze, dobrze, dobrze, dobrze.
+{80363}{80438}Otwórz oczy.
+{81012}{81090}Widzia³aœ to ju¿?
+{81286}{81323}Nie.
+{81483}{81515}Khan.|- Dobra.
+{81554}{81587}Wyjdziesz za mnie.
+{81811}{81846}Wyjdziesz za mnie.
+{81908}{81985}Ok.|- Wyjdziesz za mnie.
+{82063}{82140}Nie mo¿esz siê z ni¹ o¿eniæ.|To bluŸnierstwo!
+{82150}{82234}Jeœli to zrobisz,|to nic nas ju¿ nie bêdzie ³¹czy³o.
+{82238}{82321}W moim domu nie bêdzie dla ciebie miejsca.
+{82325}{82372}- Ona jest hindusk¹.|- Hinduska?
+{82376}{82463}Ró¿nimy siê.
+{82563}{82609}Nie ma innych ró¿nic.
+{82613}{82674}Dobrzy ludzie,|Ÿli ludzie.
+{82678}{82775}i nie ma innych ró¿nic.
+{83102}{83214}Po œlubie bêdê siê nazywa³|Sameer Khan.
+{83238}{83321}Bêdziesz Sameer Khan,|z akcentem.
+{86997}{87034}Khan.|- Tak
+{87085}{87141}Nie mo¿emy tego zrobiæ bez dotykania.
+{87145}{87171}Wiem.|- Ty wiesz.
+{87175}{87199}Tak.
+{87203}{87275}Przeczyta³em w tej ksi¹¿ce.
+{87280}{87374}Kontakty g³upków, wydana|przez doktora. Ryszard k. Woomer.
+{87390}{87459}Ok. £adne obrazki.
+{87557}{87585}Myœlê, ¿e powinniœmy to robiæ.
+{87589}{87742}Teraz, teraz powinniœmy to zrobiæ teraz.|- Chwilkê, a..
+{87746}{87784}Och, nie, nie, nie chwilê.
+{87788}{87819}Tak.
+{87823}{87880}To bêdzie trwa³o d³u¿ej ni¿ chwilê.
+{88895}{88937}Pa, Khan.|- Pa, Sam.
+{88945}{89012}Lunch. Lunch. Lunch. Lunch. Lunch.|- Szybko, szybko.
+{89016}{89034}Pa, Joe.
+{89038}{89100}Pa! Mój kochany!
+{89590}{89635}Twoje w³osy wygl¹daj¹|bardzo ³adnie, proszê pani.
+{89639}{89715}Dziêkujê, kochanie.|- Proszê bardzo, kochanie. - Zapraszamy ponownie..
+{89726}{89801}Flirtowa³eœ z ni¹?|- Tak.
+{89892}{89948}Reese, muszê odrabiaæ lekcje.|Pozwól mi iœæ do domu.
+{89952}{89991}Tylko 10 minut, ok|- Tylko 10 minut.
+{89995}{90022}W porz¹dku.
+{90029}{90118}Niespodzianka.
+{90170}{90209}Dziêkujê, tato.
+{90215}{90273}Tato? To dla mnie?
+{90277}{90391}Szczêœliwych urodzin.
+{90451}{90588}Mandira. Mandira mo¿emy|iœæ do ³ó¿ka na seks, proszê. - Teraz?
+{90600}{90641}Teraz, teraz jest dobrze.
+{91027}{91062}Z ³ask¹ Allaha.
+{91066}{91139}Spe³ni³em obietnicê któr¹ da³em mamie.
+{91150}{91228}Mam szczêœliwe ¿ycie.
+{91801}{91823}Khan w³¹cz telewizor.
+{91827}{91875}Tak, Sarah|oddzwoniê, w porz¹dku.
+{91913}{91976}Nigdy nie widzia³em|czegoœ takiego..
+{91997}{92039}O mój Bo¿e!
+{92050}{92163}Drugi samolot.. sekunda|samolot w³aœnie dolecia³ do innej wie¿y.
+{92167}{92282}Panorama Manhattanu|zosta³ zmieniona na zawsze.
+{92287}{92360}w Nowym Jorku ju¿ nie ma..
+{92477}{92526}Obie wie¿e zosta³y zniszczone.
+{92530}{92626}To musia³ byæ|zaplanowany atak..
+{93402}{93498}Dlaczego pani Garrick zbiera|pieni¹dze?
+{93502}{93548}Dla rodzin stra¿aków,
+{93552}{93652}którzy zmarli ratuj¹c|ludzi podczas ataku 11 wrzeœnia.
+{93927}{94014}Zakat jest wa¿ny w Islamie.
+{94025}{94075}W Islamie oni ofiarowuj¹ pewien|procent...
+{94079}{94125}..dochodu ka¿dego roku na dobroczynnoœæ.|- tak.
+{94129}{94168}W tym roku, jak mog³oby|byæ inaczej?
+{94172}{94311}Tak, 3502 dolarów|50 centów, dok³adnie.
+{95663}{95824}W zachodnim œwiecie,|historia jest oznaczona przez BC i AD.
+{95829}{95892}Ale teraz dosz³a trzecia.
+{95902}{95963}Po 11 wrzeœnia.
+{96066}{96136}Raporty z|ró¿nych czêœci Ameryki,
+{96140}{96228}..muzu³manie s¹|gotowi do ataku.
+{96274}{96313}Cofnij siê.
+{96325}{96357}OdejdŸ.
+{96361}{96433}Pracownik Sikh w Michigan|zosta³ zastrzelony przez swojego pracodawcê..
+{96437}{96512}...dlatego, ¿e by³|kojarzony z Afganistanem.
+{96516}{96586}W wyniku 9/11, wielu|Amerykañskich muzu³manów zmienia..
+{96590}{96661}..nazwiska by uciec|od rasizmu.
+{96665}{96734}Pytania odnosz¹ siê do|tendencyjnych opinii Amerykanów..
+{96738}{96788}...o spo³ecznoœæ Islamu.
+{96792}{96881}Nawet kobiety muzu³mañskie w|hijabs s¹ na celowniku.
+{96885}{97042}Po 9/11, Amerykanie id¹|w kierunku Islamskich mieszkañców..
+{97046}{97075}..szybko siê zmienia.
+{97163}{97206}Musi byæ ju¿ póŸno.
+{97210}{97250}Dzisiaj siê przejdziemy..
+{97254}{97299}I zjemy|lody po drodze. - Tak.
+{97303}{97334}ChodŸmy.
+{97341}{97376}Ze wszystkich religii na œwiecie..
+{97380}{97446}Islam jest najbardziej brutalny|i agresywny.
+{97450}{97572}Zachêca do zabijania "|Jihad", jak to siê mówi, w imiê Boga.
+{98063}{98188}Sam musisz powiedzieæ|o tym mamie. - Nie, Reese.
+{98197}{98261}Ju¿ ma|zbyt wiele zmartwieñ.
+{98808}{98862}Wynoœ siê z mojego kraju.
+{99272}{99376}Nie noœ tego teraz.
+{99530}{99620}Allah zrozumie.|Ludzie nie.
+{99704}{99741}Nigdy.
+{99902}{99933}Tak?
+{99953}{99986}Nazywam siê Mandira.
+{99990}{100090}Gdy us³ysza³am o Haseenie...
+{100140}{100215}Jest na górze.
+{100353}{100428}On nie wejdzie.
+{100929}{101001}WejdŸ.|Proszê.
+{101453}{101540}Jesteœ moim kochanym synem.
+{101684}{101778}Dobra, Mandira,|do³¹czysz do nas w poniedzia³ek.
+{101804}{101839}Dziêkujê bardzo.
+{101861}{101922}Tylko chcê wyjaœniæ jedn¹ rzecz.
+{101933}{102018}Moje nazwisko to Khan,|mój m¹¿ jest muzu³maninem.
+{102055}{102165}Zobaczymy siê w poniedzia³ek.|- Dziêki.
+{102266}{102355}Khan. Dosta³am pracê, l dosta³am tê pracê.|- Dobra.
+{102359}{102385}Dosta³am tê pracê.|- Dobra.
+{102407}{102496}Teraz wszystko bêdzie dobrze.
+{103002}{103107}Przyby³em do Meksyku,|¿eby spotkaæ siê z prezydentem.
+{103184}{103252}Tam jest kolumna 12 samochodów.
+{103256}{103297}Ale nikt nie powiedzia³,
+{103302}{103422}w którym z nich siedzi prezydent.
+{103696}{103736}Nie wiem dlaczego Mandira.
+{103740}{103848}Nie udaje mi siê spotkaæ prezydenta.
+{103853}{103917}Ale muszê siê z nim spotkaæ.
+{103922}{104013}Muszê mu powiedzieæ o Samie.
+{104112}{104149}Sam. Khan.
+{104153}{104194}Wiêc jesteœcie ch³opcy.
+{104198}{104243}Tak, jak min¹³ dzieñ?
+{104247}{104287}Znowu Xbox?
+{104309}{104360}Zróbcie miejsce dla mnie,|zróbcie miejsce dla mnie.
+{104364}{104416}Nie przytulaj mnie mama.|- ChodŸ tu, kochanie.
+{104420}{104446}Nie przytulaj mnie.
+{104453}{104548}I jak siê masz kochanie? - Nie, nie|no nie przytulaj mnie, nie.
+{104660}{104705}Telefon.|- Wiem.
+{104709}{104753}Ale muszê odebraæ.|- Dlaczego?
+{104759}{104806}Poniewa¿ nie mam wyboru.
+{104861}{104926}Halo. Hej Sarah.
+{105127}{105197}Reese, daj pani Khan sa³atê.
+{105226}{105276}Sam, w porz¹dku?|- Tak, w porz¹dku.
+{105280}{105338}Sarah, w porz¹dku.
+{105410}{105444}W porz¹dku.
+{105514}{105538}Rizvan, jak kurczak?
+{105542}{105624}Smakuje ci?|- Nie, wcale nie.
+{105702}{105765}Czy.. nie za¿artowa³em?
+{105779}{105812}Tak, zrobi³eœ, Rizvan.
+{105816}{105904}Naprawdê bardzo dobre.|- Dziêkujê Mark.
+{105909}{105958}Ale kurczak jest dobry.
+{105977}{106067}To nowy przepis.|- Zrobiê to jeszcze raz.
+{106110}{106199}Mark idzie na|wojnê w Afganistanie, Mandira.
+{106233}{106270}Mama mia³a racjê.
+{106276}{106326}Relacje nie s¹ oparte na krwi.
+{106332}{106366}mo¿na je zbudowaæ na mi³oœci,
+{106370}{106479}Sara, Mark stali siê czêœci¹ naszego œwiata.
+{106491}{106588}Ale nigdy im o tym nie powiedzia³em.
+{106604}{106689}Powinienem im powiedzieæ.
+{107934}{108058}Rozdzia³ pi¹ty, werset 32 z|Koranu, Bóg zrz¹dzi³, ¿e..
+{108062}{108122}Gdy jeden niewinny zginie,
+{108127}{108235}To razem z nim ginie|ca³e cz³owieczeñstwo.
+{108498}{108539}Wiem o tym.
+{108543}{108660}Cenê tysi¹ca niewinnych, którzy zginêli|11 wrzeœnia.
+{108664}{108731}Musia³o zap³aciæ ca³e spo³eczeñstwo.
+{108735}{108843}Ale najwiêksz¹ cenê musieliœmy oboje sp³aciæ.
+{108858}{108917}Nigdy sobie tego nie wyobra¿a³em.
+{108921}{108994}Dlaczego to przydarzy³o siê nam.
+{108998}{109058}Dlaczego?
+{109810}{109909}Kupi³em ci buty...|przymierz.
+{109952}{110016}Nie teraz.|- Zwroty, s¹ uwzglêdniane w ci¹gu czternastu dni.
+{110020}{110048}Przymierz teraz.|- Nie teraz.
+{110052}{110084}Nie, nie, przymierzê teraz, przymierzê teraz.
+{110088}{110144}Powiedzia³em nie teraz.|- Dobra.
+{110196}{110230}Ok.
+{110283}{110348}Zwroty, s¹ uwzglêdniane w ci¹gu czternastu dni. Ok
+{110452}{110485}Hej.
+{110503}{110597}Przepraszam. Nie powinienem krzyczeæ.|- Tak, bardzo g³oœno.
+{110680}{110720}Khan, proszê nie gniewaj siê na mnie.
+{110724}{110765}Nie mam ¿adnych przyjació³|z wyj¹tkiem ciebie.
+{110769}{110818}K³amca. K³amca.
+{110822}{110849}Reese jest twoim przyjacielem.
+{110853}{110879}On jest twoim przyjacielem.|- Prawda.
+{110883}{110934}Jesteœ k³amc¹. On jest twoim przyjacielem.
+{110938}{110984}Buty s¹ super.|- Dziêkujê.
+{110988}{111025}Mogê je przymierzyæ?|- Nie.
+{111029}{111082}Proszê.|- Nie, proœ.
+{111093}{111134}Chcesz zagraæ?|- Nie.
+{111138}{111163}Skopiê ciê.
+{111167}{111217}Skopiê ci ty³ek.|- Oh, skop mi ty³ek.
+{111221}{111249}Ssij.|- Ssij.
+{111253}{111284}Ssij.|- Nie, bêdê ci ssa³...
+{111288}{111327}Skopie ci ty³ek.|- Skopiesz mi ty³ek.
+{111331}{111357}Tak.|- Tutaj ³ap.
+{111361}{111390}Dobra, tu ³ap.
+{111394}{111449}Dziêkujê, do widzenia.|- Pa.
+{111453}{111505}Hej, Sam.
+{111529}{111618}K³amca. K³amca. Bum w ogieñ.
+{111761}{111810}Mama, to daleko.
+{111816}{111849}Idê do szko³y.|- Dzieñ dobry.
+{111853}{111926}Mamo, poœpiesz siê...
+{112045}{112108}SpóŸniê siê, dziœ mam trening.
+{112113}{112160}Musisz graæ w pi³kê?
+{112164}{112192}Masz na fryzjera?
+{112196}{112226}Bardzo m¹dry.
+{112230}{112313}Jab³uszko moich oczu!|Kochaj mnie a¿ do œmierci!
+{112362}{112413}Sam. Sam.
+{112417}{112501}Czemu on tak dziwnie chodzi?
+{112505}{112598}Czemu siê tak dziwnie œmiejesz...
+{112993}{113034}Nadal pamiêtam
+{113038}{113117}jak ostatnio siê œmia³aœ.
+{113121}{113191}Reese. Reese.
+{113199}{113229}Reese, nie|rozmawiasz od oœmiu dni.
+{113233}{113261}Co siê dzieje?|- Zostaw mnie w spokoju.
+{113265}{113310}Co z tob¹?|Spytaj tatê.
+{113314}{113356}Po prostu.. nie mów o tacie.
+{113360}{113410}No dalej, Reese, jesteœmy najlepszymi przyjació³mi.|Nasze mamy s¹ najlepszymi przyjació³kami.
+{113414}{113462}Wiesz, co ci ludzie|nie s¹ przyjació³mi.
+{113466}{113519}Wszystko, co dotyczy|twojego "Jihad" czy czegokolwiek.
+{113523}{113554}Co ty gadasz cz³owieku?
+{113558}{113599}Reese, pos³uchaj mnie.|- OdejdŸ.
+{113603}{113649}Nie, Reese, s³uchaj..|- Zamknij siê i idŸ! - S³uchaj.
+{113653}{113722}Sameer, powiedzia³: odejdŸ.|- Pos³uchaj mnie cz³owieku.
+{113726}{113754}- OdejdŸ.
+{113758}{113783}Spójrz na tych ma³ych bachorów.
+{113787}{113856}Hej, panie, dalej|ju¿ czas. ChodŸ..
+{113860}{113889}Nie s³ysza³eœ?
+{113893}{113926}Powiedzia³: ''Daj mi spokój''.
+{113930}{113972}Wiêc dlaczego nie pójdziesz|do domu do mamusi.
+{113976}{114040}Zostaw go.|- Co?
+{114044}{114084}Powiedzia³em, zostaw.|- Co powiedzia³eœ?
+{114088}{114137}S³ysza³eœ, odejdŸ.
+{114164}{114201}Jim, niech idzie.|- O co chodzi?
+{114205}{114240}Nie zale¿y Ci na zmar³ym ojcu?|- Tak, ale..
+{114244}{114307}Osama twój kochanek?|- Daj mu odejœæ.
+{114311}{114349}Wiêc.. jesteœ trupem.
+{114462}{114512}Przestañcie ch³opaki, to go boli.
+{114536}{114579}Oh, podoba mu siê.
+{114646}{114692}Co on robi.
+{114696}{114738}£apcie go ch³opaki.
+{114896}{114942}Hej, synu Osamy.
+{114946}{114984}Ty krwiopijco.
+{115196}{115283}Uciekaj.
+{115928}{116024}Ty dupku.|- Co powiedzia³eœ?
+{116033}{116069}Dupek.
+{116593}{116652}Sameer. ChodŸ kolego, wstañ.
+{116656}{116684}Sameer.
+{116688}{116726}Sameer, chodŸ.
+{116730}{116799}Sameer. Sameer.
+{116803}{116859}Cholera.|- ChodŸ.
+{116863}{116894}Nic siê nie sta³o, ok.
+{116898}{116968}Nic siê nie sta³o|nie sta³o.
+{116972}{117008}Albo..
+{117012}{117055}S³yszysz mnie?
+{117684}{117712}Pani Khan. Jestem detektyw Garcia.
+{117716}{117766}I chcê zadaæ kilka|pytañ?
+{117770}{117809}PóŸniej.|- ChodŸmy.
+{117813}{117887}To uraz?|- Tak, s¹..
+{117891}{117939}odbarwienia, przebarwienia..|twarzy.
+{117943}{117975}Jaki ma puls?|- Szybki puls.
+{117979}{118054}Mo¿liwy krwotok.|Mo¿liwe pêkniêcie œledziony.
+{118058}{118115}Co siê dzieje?|- Musimy to zrobiæ szybko, ch³opaki.
+{118119}{118174}On straci³ wiele krwi. Trzeba,|mu daæ krew.
+{118178}{118224}Musimy to zrobiæ szybko.
+{118240}{118282}Pêkniêta œledziona.
+{118294}{118409}Pêkniêta œledziona. Pêkniêta œledziona. Pêkniêta œledziona.
+{118448}{118491}szybciej, szybciej, szybciej..
+{118501}{118557}proszê, tu zostaæ.
+{118631}{118663}Dobrze, hej co my tu mamy,|hej co mamy?
+{118667}{118701}Nie, ma objawów krwawienia.
+{118726}{118751}Poka¿ mi wnêtrznoœci.
+{118755}{118795}Serce s³abo bije.|- Dobra.
+{118799}{118858}Dobra, teraz defibrylacja.|- Kardiogram..
+{118862}{118911}Daj mi defibrylator|- Gotowa defibrylacja..
+{118915}{118948}Dobra, jedziemy wstrz¹s 200.
+{118952}{118988}Gotowe.
+{118997}{119027}Teraz.
+{119044}{119074}200.
+{119078}{119223}Jeden, dwa, trzy...|- Wci¹¿ nie ma têtna.
+{119240}{119269}Dobrze teraz 300.
+{119273}{119305}Teraz.
+{119340}{119386}Wci¹¿ nie ma têtna, doktorze.
+{119541}{119584}Straciliœmy go.
+{119588}{119647}Godzina zgonu, 20:05.
+{120136}{120174}Sam.
+{120311}{120336}Pêkniêta œledziona.. œledziona.
+{120340}{120481}To organ cia³a, któremu|lekarze nie pomog¹!
+{120487}{120612}Jeœli aspiryna mo¿e ratowaæ ¿ycie.
+{120616}{120721}Ale mo¿e te¿ spowodowaæ neumokologiczn¹ infekcjê.
+{120758}{120801}On nie ¿yje.
+{120852}{120888}On nie ¿yje..
+{121017}{121063}œledziona.. têtnica zablokowana.
+{121067}{121116}Godzina zgonu, 20:05.
+{121201}{121290}Godzina zgonu, 20:05.
+{121377}{121473}Godzina zgonu, 20:05.
+{121579}{121704}"Nale¿ymy do Allaha i do niego wracamy".
+{124626}{124663}Przepraszam, ¿e tak póŸno.
+{124667}{124761}Ale 48 godzin jest najlepsze|dla œledztwa by z³apaæ napastników. - Tak.
+{124765}{124830}Teraz, przysz³y|lekarskie raporty.
+{124834}{124892}Atak na|syna by³ bardzo osobisty pani Khan.
+{124896}{124954}Sta³o siê to na|boisku..
+{124979}{125017}Inspektor Garcia powiedzia³ nam...
+{125021}{125095}¿e œmieræ naszego Sama mog³a byæ|atakiem na tle religijnym...
+{125101}{125252}Rana na jego ciele œwiadczy o tym|¿e zosta³ zabity, poniewa¿ by³ muzu³maninem
+{125279}{125348}Ale jednej rzeczy nie mogê zrozumieæ
+{125354}{125447}Bycie Muzu³maninem nie jest z³e...
+{126180}{126257}Zabili go...|Mandira.
+{126348}{126421}ChodŸmy do domu.
+{126488}{126560}Pora na kolacjê.
+{126731}{126848}S³uchasz co do ciebie mówiê...|zabiliœmy go...
+{126866}{126940}To wszystko moja wina.
+{126965}{127087}Jeœli bym za ciebie nie wysz³a,|to by siê nie sta³o.
+{127143}{127236}Jak bardzo siê kochamy...
+{127260}{127319}Dla Sama...|to bez ró¿nicy.
+{127323}{127406}Jeœli zmieni³by imiê...
+{127410}{127492}Jeœli Khan to jego nazwisko...
+{127496}{127543}Ale siê myli³am
+{127547}{127635}to robi ró¿nicê...
+{127645}{127727}Nigdy nie chcia³am poœlubiæ Muzu³manina.
+{127732}{127803}Sam, jeœli by³by Rathod (hindus),|dziœ by ¿y³.
+{127807}{127936}Umar³, poniewa¿ nazywa³ siê Khan,|umar³ z powodu twojego nazwiska.
+{128028}{128131}Nie rozumiem co mówisz?
+{128220}{128291}Chcê umrzeæ!|Proszê, nie umieraj..
+{128405}{128477}Nie mo¿esz umrzeæ... Proszê nie umieraj..
+{128531}{128564}Zostaw mnie sam¹!|Proszê.
+{128568}{128617}Nie chcê ciê wiêcej widzieæ.
+{128621}{128741}Za ka¿dym razem gdy ciê widzê|przypomina mi siê Sam!
+{128836}{128890}Ju¿ d³u¿ej nie wytrzymam!
+{128894}{128968}Zostawiam ciê!
+{129008}{129118}Dlaczego masz iœæ,|to twój dom, ja odejdê. OdejdŸ
+{129609}{129691}Kiedy mam wróciæ?|Kiedy masz wróciæ?
+{129890}{129944}30 tysiêcy ludzi tu mieszka
+{129948}{130054}i 30 tysiêcy ludzi ciê nienawidzi.
+{130062}{130133}Powiedz wszystkim, ¿e nie jesteœ terroryst¹...
+{130137}{130261}Czemu tylko im...|powiedz to wszystkim w Ameryce...
+{130276}{130346}Mo¿esz to zrobiæ?
+{130355}{130378}Nie.
+{130382}{130493}Dlaczego nie powiesz prezydentowi Ameryki...|Nazywam siê Khan i nie jestem terroryst¹.
+{130615}{130737}On mo¿e powiedzieæ wszystkim ¿e mój Sam|nie by³ synem terrorysty i jego ojciec te¿ nie.
+{130738}{130776}To by³o moje dziecko..
+{130989}{131108}Gdy to osi¹gniesz, bêdziesz móg³ wróciæ.
+{133624}{133720}Poczu³em ból w sercu|kiedy ciê opuszcza³em...
+{133724}{133847}Myœla³em, ¿e to mog¹ byæ gazy,|wiêc wypi³em herbatkê z czosnkiem.
+{133881}{133969}Lecz ból nie znikn¹³...
+{139637}{139747}Wszystko co wtedy powiedzia³aœ by³o powiedziane w furii...
+{139778}{139869}Wszyscy wiemy jak bardzo go kochasz.
+{139873}{139929}Nie mam miejsca na mi³oœæ.
+{139933}{140066}Mi³oœæ robi mnie niezdarn¹.|A nienawiœæ daje mi si³ê do latania.
+{140079}{140204}Muszê walczyæ za Sama.|Nie mogê byæ teraz ¿on¹ Khana.
+{140220}{140330}Jestem tylko matk¹, której syn zosta³|zamordowany.
+{140617}{140689}To by³ d³ugi dzieñ, i|sprzedano tyle biletów
+{140713}{140773}Oddzwoniê, w porz¹dku.
+{140838}{140917}Kolacja z prezydentem kosztuje $500.
+{141028}{141093}To.. to 500.
+{141154}{141235}Z jakiego jesteœ wyznania?|- Wyznania? Wyznania?
+{141249}{141308}Wpuszczamy tylko Chrzeœcijan.
+{141312}{141427}Ale.. tu pisze, ¿e to|fundusz na projekt w Afryce.
+{141436}{141472}Dla chrzeœcijan, skarbie.
+{141476}{141564}Skarbie, skarbie zatrzymaj je.
+{141601}{141657}Poniewa¿ w Afryce nie ma chrzeœcijañstwa.
+{141721}{141805}Skarbie. skarbie, nakarm Afrykê.
+{142140}{142211}Jego te¿ zapytaj...|Przepraszam jesteœ g³odny?
+{143388}{143481}Jak siê nazywasz?|- Rizwan Khan.
+{143510}{143597}Jestem Imran, a ona Sajid.
+{143626}{143686}Gdzie siê wybierasz?|Czas iœæ do autobusu.
+{143690}{143758}Czas na modlitwê.
+{143777}{143842}Teraz?|Tu?
+{143879}{143996}Mo¿esz siê modliæ wœród tych ludzi?
+{144141}{144240}Nie, jeœli masz z³e intencje.
+{146648}{146684}Mój Bo¿e, moje kolana.
+{146688}{146744}O mój Bo¿e, moje kolano krwawi.
+{146783}{146878}Przepraszam,|ale nie mogê wyleczyæ kolana.
+{146883}{146980}Ale mo¿esz przynajmniej pomóc proszê.|- Pomóc?
+{147006}{147065}O Oh, tak mogê to zrobiæ.
+{147085}{147123}Dobra, dziêki.
+{147129}{147183}Joel, lepiej ¿ebyœ to by³ ty.
+{147238}{147276}Halo.
+{147285}{147324}Jesteœ anio³em.
+{147328}{147356}Uratowa³eœ mi dziecko.
+{147360}{147407}Nie móg³ ju¿|nie k³amie, krwawi³.
+{147411}{147445}Oh, dziêkujê, dziêkujê.
+{147449}{147516}Ty nie jesteœ rozbrykany?|- Proszê przytul mnie.
+{147520}{147562}W porz¹dku.|- To moja Mama Jenny.
+{147566}{147640}Zawsze stara siê wszystkich przytuliæ.|- Mama Jenny, nie przytulaj mnie.
+{147644}{147783}Joel lzale Williams, mówi³am|nie bierz roweru.
+{147787}{147850}Teraz do ³ó¿ka.|- Tak, mamo.
+{147854}{147927}Ty. Ty Mr. pomagasz|- Rizvan.
+{147931}{148004}Rizvan. Och, g³odne dziecko?|Chcesz trochê obiadu?
+{148008}{148068}Nie, chcê du¿o obiadu.
+{148124}{148172}Najpierw musimy zdj¹æ z|ciebie ubranie.
+{148176}{148251}Chcesz mnie zobaczyæ nago?|- Nie, nie, nie.
+{148255}{148309}Umyj siê,|to wszystko.
+{148313}{148403}Œmieszna fryzura Joela i jego mamy|Jenny jest œwietna.
+{148407}{148483}Mama Jenny jest trochê puszysta...
+{148489}{148564}Ale ich lubiê...
+{148793}{148914}Mama Jenny mia³a starszego syna,|który zgin¹³ na wojnie w Iraku...
+{149120}{149218}Mama Jenny pyta³a mnie o Sameera.
+{149222}{149311}Mija 179 dzieñ od kiedy Sam nas opuœci³...
+{149315}{149433}i to pierwszy raz gdy ktoœ mnie o niego spyta³...
+{149965}{150033}W tej wiosce ¿yj¹ 204 osoby.
+{150038}{150123}i dok³adnie 754 krowy...
+{150194}{150274}Wszyscy tu pracuj¹ na farmie...
+{150280}{150365}chodz¹ do koœcio³a siê modliæ...
+{150466}{150590}Dziœ jest dzieñ pamiêci zmar³ych na wojnie w Iraku.
+{150763}{150872}Mama Jenny do³¹czy³a imiê Sama do mêczenników.
+{150909}{151053}Mama Jenny twierdzi,|¿e gdy o nich mówimy to jesteœmy bli¿ej nich.
+{151163}{151243}Moja mama nigdy nie by³a tak samotna,|p³acze ca³y czas.
+{151274}{151329}Lubiê mojego brata tak bardzo,|i chcê go poznaæ..
+{151333}{151398}..czy on tam jest tam,|proszê.
+{151434}{151495}Stara³em siê Mandira...
+{151502}{151601}zbli¿yæ do Sama.
+{151607}{151694}Sameer Rathor Khan.|Mój syn.
+{151815}{151881}Sam lubi³ graæ na x-boxie,|i w pi³kê...
+{151885}{151995}Tak bardzo lubi³ swoje korki,|¿e w nich spa³.
+{151999}{152040}Taki by³ jego z³y nawyk.
+{152044}{152117}Sam mia³ 6 lat gdy|o¿eni³em siê z jego mam¹.
+{152121}{152182}Sameer by³ dobrym synem.
+{152186}{152313}Nie wstydzi³ siê dzieliæ mi³oœci¹ mamy...
+{152383}{152454}Ale ja mog³em byæ lepszym ojcem.
+{152458}{152583}Inni ojcowie czuli potrzeby swoich dzieci.
+{152595}{152688}Ale ja nic nie czu³em...
+{152699}{152790}Wiêc nie mog³em ich spe³niæ.
+{152980}{153063}Sam mia³ jeszcze jeden z³y nawyk.|Mówi³ same dobre rzeczy.
+{153067}{153141}Nie mówi³ nam o z³ych rzeczach...
+{153146}{153271}Nie powiedzia³ mi, gdy przegra³a|moja ulubiona dru¿yna.
+{153321}{153364}Mówi³ mi tylko gdy wygrali...
+{153369}{153501}Dawa³em mu jego ulubione czekoladowe lody.
+{153773}{153863}Zmar³ 27 listopada 2007.
+{153896}{153993}Mia³ 13 lat, 9 miesiêcy i 4 dni.
+{154002}{154134}Sameer nie tylko by³ moim synem,|ale i przyjacielem.
+{154145}{154227}Moim jedynym najlepszym przyjacielem...
+{154580}{154694}Bóg jest szczêœliwy bo|jest teraz z nim w niebie...
+{158548}{158607}Co masz na myœli|przez zamkniêcie sprawy?
+{158611}{158656}Zrozum, to szeœæ miesiêcy.
+{158660}{158717}Dobra, nie ma œwiadków, nie ma podejrzanych,|¿adnych dowodów.
+{158721}{158779}Nie by³o ¿adnego|ruchu w tej sprawie, pani Khan.
+{158783}{158818}Spójrz, tak naprawdê nie mamy wyboru.
+{158822}{158875}Ale wiesz, mo¿e.. mo¿e|ktoœ w szkole..
+{158879}{158904}coœ pamiêta.
+{158908}{158957}Wiesz, mo¿e chodz¹æ|od drzwi do drzwi, od klasy do klasy.
+{158961}{159000}Od drzwi do drzwi domu,|i..
+{159004}{159059}Wiesz ju¿ to robi³em.|- Ale, wie pan..
+{159063}{159099}Mo¿e coœ|jeszcze, znajdziesz.
+{159103}{159142}Widzisz te sterty?
+{159146}{159208}To s¹ ci, którzy|czekaj¹ na sprawiedliwoœæ.
+{159219}{159278}Przepraszam,|pani Khan. Naprawdê.
+{159282}{159349}Czasami naprawdê nie|ma odpowiedzi. - Nie.
+{159368}{159412}Nie zgadzam siê z tym.
+{159426}{159475}Nie zgadzam siê z tym.
+{159479}{159529}Musi byæ odpowiedŸ.
+{159571}{159647}A jeœli nie mo¿esz znaleŸæ, ja znajdê.
+{160209}{160236}Witam.|- Witam.
+{160240}{160307}Szukam ch³opców, którzy zabili mojego syna.
+{160311}{160341}¯adnych informacji.|To mój numer. - Dobra.
+{160701}{160779}Dotar³em do Los Angeles...
+{160783}{160910}Prezydent przyjedzie do tej uczelni...
+{160993}{161131}Jestem 3 dni wczeœniej,|wiêc bêdê móg³ go spotkaæ.
+{161257}{161338}Modlê siê o to...
+{161629}{161697}Porozmawiajmy bracia...
+{161702}{161752}Mówi³em to ju¿ wczeœniej...
+{161756}{161870}Nie mam nic do|¿ydowskich chrzeœcijan.
+{161889}{161989}Nie mam problemu z moimi braæmi hindusami...
+{161993}{162126}Wielu pacjentów|jest leczonych w moim szpitalu.
+{162163}{162239}Z³oszczê siê, ¿e ³aska..
+{162243}{162288}..nie jest|odwzajemniona dla nas muzu³manów.
+{162292}{162356}Krew siê we mnie gotuje...
+{162360}{162435}Gdy izraelscy ¿ydzi,|brutalnie...
+{162439}{162518}znêcaj¹ siê nad naszymi palestyñskimi braæmi...
+{162523}{162646}Albo okrutni hindusi,|zabijaj¹ nasze kobiety i dzieci.
+{162651}{162732}Gotuje siê we mnie krew...
+{162767}{162854}Czy wam krew te¿ siê gotuje...
+{162940}{163017}Wiêc zróbmy coœ...
+{163070}{163106}Ja...|doktor Faizan Rehman...
+{163110}{163157}przysiêgam, ¿e jestem gotowy...
+{163161}{163233}Czy wy jesteœcie gotowi?|Gotowi.
+{163467}{163633}Bo¿e dlaczego|lbrahim poœwiêci³ swego syna.
+{163660}{163816}Pytanie na pytanie,|lbrahim zgodzi³ siê na go poœwiêciæ.
+{163852}{163928}Teraz nasza kolej..
+{163932}{164031}To nasz obowi¹zek|przelaæ swoj¹ krew w imiê Islamu...
+{164036}{164082}Taka jest wola boska...
+{164086}{164172}Taka jest wola islamu...
+{164337}{164407}K³amiesz.
+{164462}{164507}Dlaczego?
+{164511}{164590}Nie wierzysz, ¿e Bóg prosi o ofiarê.
+{164594}{164641}Nie, nie.
+{164669}{164711}Moja mama opowiada³a mi historiê.
+{164738}{164838}Ibrahim Saint nie w¹tpi³|w mi³osierdzie Pana.
+{164849}{164885}Nie, nie, nie. Nie.
+{164932}{165008}Historia jest przyk³adem jego|ogromnej wiary i silnej wiary.
+{165023}{165072}I to jest powód..
+{165086}{165167}...mimo ¿e pod¿ega³|obcy wielokrotnie..
+{165179}{165252}..Ibrahim Saint nie zszed³|z drogi prawoœci.
+{165256}{165281}Nie.
+{165285}{165331}Nie s³ucha³ obcego.
+{165335}{165443}By³ pewien, ¿e Bóg nie pozwoli|by krew jego dziecka posz³a na marne.
+{165473}{165511}I mia³ racjê.
+{165535}{165629}potê¿ny Bóg da³|Ismail ¿ycie.
+{165651}{165743}Moja mama powiedzia³a tak¿e, Rizvan..
+{165779}{165922}t¹ historiê, która pokazuje, ¿e|drogi Boga to, drogi mi³oœci..
+{165930}{166047}..nie nienawiœci i wojny. ''
+{166114}{166183}K³amiesz.
+{166259}{166349}Mora³ jest jasny.
+{166389}{166483}Bo¿a droga, to droga mi³oœci...
+{166547}{166619}Kim jest ten nieznajomy...|Ja nie k³amiê.
+{166623}{166661}Nasz czas..|- Zapytaj go....
+{166665}{166723}nieznajomy, który próbowa³|odwieœæ lbrahima z drogi..
+{166727}{166763}...on by³ niewierny?
+{166767}{166793}Jakie to ma znaczenie, kto to?
+{166797}{166827}Ale doktorze, kim by³?
+{166831}{166876}S³uchaj mogê wszystko wyjaœniæ.
+{166885}{166961}Bracie, powiedz nam, kim by³.
+{167115}{167249}Szatan! Szatan! Szatan!
+{167640}{167681}Œwiat jest dziwny Mandira...
+{167685}{167796}Im bardzie stara³em siê zrozumieæ,|tym mniej wiedzia³em.
+{167842}{167919}Brakuje mi ciebie.
+{168057}{168127}Gdzie jesteœ?
+{168146}{168246}Masz numer do F.B.I?|- F.B.I.
+{168274}{168333}Po co?
+{168997}{169049}To nasz teren, a oni nas wywalaj¹.
+{169053}{169159}Nie wiem czemu ich obchodzi ten prezydent.
+{169193}{169263}Nie ma lepszej|hinduski ni¿ ty. - Naprawdê.
+{169542}{169586}Ch³opcy i dziewczêta.
+{169590}{169663}To jest cz³owiek|na którego czekaliœcie godzinami by zobaczyæ.
+{169667}{169727}Dajmy mu|ciep³e brawa.
+{169731}{169812}Zaprezentujmy, cz³owieka,|legendê.
+{169816}{169901}Prezydenta|Stanów Zjednoczonych Ameryki.
+{169938}{169988}Dobrze, tak.
+{170093}{170131}Dobra,
+{170135}{170217}Dajmy facetowi|ciep³e brawa..
+{170221}{170252}..cenione za wsparcie.
+{170256}{170288}Ju¿ jest.
+{170336}{170412}wszystko w porz¹ku, dobrze.
+{170416}{170480}Ka¿dy, robi jakiœ ha³as.
+{170484}{170520}Prezydent.
+{170567}{170618}Panie Prezydencie...
+{170638}{170691}Panie Prezydencie...
+{170846}{170889}Panie Prezydencie...
+{170977}{171067}Nazywam siê Khan,|i nie jestem terroryst¹.
+{171222}{171265}Panie Prezydencie...
+{171298}{171374}Nazywam siê Khan,|i nie jestem terroryst¹.
+{171394}{171431}Czy on powiedzia³ terrorysta?
+{171435}{171484}Nie jestem terroryst¹.|- Terrorysta!
+{171488}{171632}Mówi, ¿e jest terroryst¹.|- Nie jestem terroryst¹.
+{171774}{171812}Ruszaj siê.
+{172337}{172382}Nie ruszaj siê.
+{172392}{172428}Mamy go.
+{172765}{172801}Nie ruszaj siê, cz³owieku. Proszê nie ruszaj.
+{172805}{172864}Trzymaj rêce|tak abym je widzia³.
+{172988}{173073}Nazywam siê Khan i nie jestem terroryst¹.
+{173081}{173119}Nie rozumiem.
+{173123}{173212}Dziwny jest, sta³ spokojnie,
+{173217}{173313}i nagle zacz¹³ krzyczeæ...|Nie jestem terrost¹..
+{173372}{173419}Musi byæ jakieœ wyjaœnienie.
+{173424}{173499}Co z tego?
+{173506}{173549}To nie nasza sprawa...
+{173554}{173610}Nie chcê siê mieszaæ w sprawy Khana.
+{173615}{173681}Boisz siê, bo to Khan...
+{173685}{173759}Nie ba³abyœ siê, jeœli to by³aby Khanna...
+{173763}{173853}Wiesz o co mi chodzi...
+{173887}{173968}To mój projekt...
+{173992}{174066}Jesteœ ze mn¹?
+{174283}{174344}Znów pope³ni³em b³¹d.
+{174348}{174408}I prezydent jest na mnie z³y.
+{174412}{174497}Powiedzia³ to sêdziemu...
+{174507}{174612}a on zdecydowa³ mnie zamkn¹æ.
+{174887}{174978}Kaza³ mi spotkaæ siê z psychiatr¹...
+{174982}{175066}Powiedzia³, ¿e potem siê spotkamy.
+{175072}{175165}PóŸniej powiedzia³em mu,|¿e nie jestem wrogiem.
+{175170}{175234}Nie jestem z³y...
+{175238}{175326}Nie mogê nic powiedzieæ.
+{175345}{175423}Bardzo siê bojê...
+{175545}{175587}Nazywa siê Rizwan Khan.
+{175591}{175643}Nie chc¹ powiedzieæ wiêcej...
+{175647}{175724}Wiedzia³am, ¿e policja nic nie powie.
+{175729}{175835}- Co teraz?|- Jest jeszcze wiele sposobów, ¿eby siê dowiedzieæ.
+{175895}{175984}Legalne sposoby...
+{176022}{176117}Wszystko o Rizwanie Khan.
+{176364}{176425}Tak, mam informacje, ¿e to|œwietny kawa³ek na papier, w porz¹dku.
+{176429}{176468}Ten cz³owiek, Rizvan Khan,|to prosty facet.
+{176472}{176514}Sprzedaje|produkty dla piêkna urody.
+{176518}{176547}S³uchaj.
+{176551}{176580}On nie jest wrogim bojownikiem.
+{176581}{176606}To, co myœlisz.
+{176610}{176677}Tylko wywiad|ekstremistów w wiêzieniu w Kabulu w zesz³ym roku.
+{176681}{176757}Dostosuj to.|Nie ma tu historii.
+{176863}{176909}To bardzo dziwne miejsce Mandira...
+{176913}{177018}Nie ma okien, ani drzwi...
+{177022}{177107}Kibel jest zamkniêty...
+{177156}{177263}Oczy mnie piek¹ i jestem œpi¹cy.
+{177284}{177388}Czasami jest tu gor¹co,|a czasem strasznie zimno.
+{177394}{177499}Mówi³em im, ¿e mogê naprawiæ klimatyzacjê...
+{177505}{177582}Ale mi nie wierzyli.
+{177587}{177659}Nie mia³em wyznaczonego czasu modlitwy,
+{177663}{177784}Gdy tylko siê ba³em...|chyli³em czo³a przed stwórc¹.
+{178391}{178536}Mo¿e s¹ Ÿli, ¿e nie mówiê im o al-kaidzie.
+{178549}{178620}Ale ja nic o nich nie wiem.
+{178624}{178757}Mandira, powinienem wczeœniej|poczytaæ o tej al-kaidzie...
+{179363}{179449}Nie mam numeru telefonu.|Chcia³bym powiedzieæ, ¿e nie mam ok³adki.
+{179454}{179518}Historia o Rizwanie Khan.
+{179522}{179576}Mam napiêty grafik.
+{179582}{179678}Nie bêdê mia³ czasu przez nastêpne dwa miesi¹ce.
+{179863}{179963}Robi³ pan to zdjêcie przed 11 wrzeœnia?
+{179985}{180052}Tak...|A co?
+{180248}{180359}Za Sardar zmieni³eœ swoje muzu³mañskie ¿ycie.
+{180363}{180452}Tutaj muzu³manie nie s¹ traktowani jak ludzie...
+{180457}{180555}a ty nie mo¿esz zmieniæ swojego grafiku.
+{181017}{181116}Nie zapomnijcie|zobaczyæ jutrzejszych wiadomoœci.
+{181364}{181427}Jest w areszcie od 15 dni,|oskar¿ony o terroryzm.
+{181432}{181513}Bez ¿adnych dowodów...
+{181523}{181636}Dziœ jesteœmy z pani¹ i panem Zakirem Khan.
+{181786}{181873}Jak mo¿na uwa¿aæ go za terrorystê,
+{181879}{181937}nie maj¹c ¿adnych dowodów.
+{181941}{182007}Powiedz im co zrobi³ miesi¹c temu.
+{182011}{182146}Zadzwoni³ do mnie miesi¹c|temu i prosi³ o numer do F.B.I
+{182351}{182415}Znaczy, mówiono nam, o|podejrzanych znakach.
+{182419}{182486}Przy³¹cz siê. Chroñ|kraj przed ekstremistami.
+{182490}{182529}A potem, gdy to robimy..
+{182533}{182589}..znajdujemy siê w wiêzieniu, tak jak mój brat.
+{182593}{182671}Tak, tu sêdzia Preston,|mo¿esz daæ mi numer FBI proszê?
+{182686}{182762}Zapytaj, dlaczego|on próbuje spotkaæ siê z prezydentem.
+{182766}{182811}Pytanie brzmi, co jest|nie tak w zwyk³ych obywatelach..
+{182815}{182868}chc¹cych zobaczyæ|prezydenta swojego kraju?
+{182882}{182971}A mo¿e to tylko dla|muzu³manina?
+{183028}{183100}Rizvan Khan|wci¹¿ traktowany jest jak winny..
+{183104}{183227}a¿ udowodni swoj¹ niewinnoœæ, dla|PBC News, Bobby Ahuja.
+{183238}{183275}Nie jestem terroryst¹.
+{183279}{183330}Ma racjê. Zakir Bhai ma racjê.
+{183334}{183365}Mówili nam...
+{183370}{183463}¿e jeœli dowiemy siê czegoœ o terrorystach...
+{183468}{183534}mamy daæ znaæ rz¹dowi...
+{183538}{183624}A gdy chcemy znaæ rezultaty
+{183628}{183701}Powtarzaj¹ te same pytania...
+{183705}{183802}Dlaczego Khan chce siê spotkaæ z prezydentem..
+{183806}{183892}Co w tym dziwnego, ¿e zwyk³a|osoba chce siê spotkaæ z prezydentem?
+{183896}{183956}Co w tym dziwnego?
+{183960}{184080}Powiedzmy jasno, muzu³manie|nie maj¹ do tego prawa.
+{185312}{185379}Dziêki temu, ¿e zadzwoni³eœ|z³apali doktora Rehmana...
+{185383}{185477}Jest jeszcze oœmiu.
+{186242}{186319}W koñcu, Rizwan Khan zosta³ uniewinniony.
+{186323}{186388}Zaraz zostanie uwolniony.
+{186392}{186463}ma³a, ale rosn¹ca grupa|wielbicieli zgromadzonych tu dzisiaj..
+{186467}{186512}nie chce|wyjechaæ.
+{186516}{186628}Bano, chodŸ szybko! Rizvan Khan|jest wolny. On ju¿ zwolniony.
+{186813}{186891}Bare Essentials Mystique, perfumy|Mandiry..
+{186895}{187018}35 dolarów, 99 centów.|W sprzeda¿y, w Walmart.
+{187038}{187089}Hej, s³awny?|- W sprzeda¿y w Walmart.
+{187093}{187141}Guru czy coœ tam?
+{187145}{187202}Niektórzy szalej¹|krzycz¹ na temat
+{187206}{187272}..niewinnoœci, a co nie.|- Szalona. Mandira.
+{187276}{187318}Mandira jest tutaj.
+{187322}{187365}Szalona, Mandira jest tutaj.
+{187369}{187436}Gdzie posz³a?
+{187438}{187469}Gdzie posz³a?
+{187473}{187533}Gdzie posz³a?|- Wysz³a tylnym wyjœciem.
+{187713}{187749}Mandira.
+{187785}{187826}Mandira.
+{187964}{187999}Mandira.
+{189499}{189576}Przepraszam Mandira,|nie mog³em siê z tob¹ spotkaæ.
+{189580}{189693}Nie mog³em spe³niæ danej ci obietnicy...
+{189740}{189869}Ale nie wiesz jak bardzo|mi ul¿y³o, gdy ciê zobaczy³em.
+{190043}{190120}Gdzie poszed³ Rizwan Khan i dlaczego|chcia³ siê spotkaæ z prezydentem?
+{190124}{190190}Nikt tego nie wie.
+{190427}{190473}Podziêkujecie mi póŸniej,|teraz odnajdŸcie Khana.
+{190477}{190551}Ta historia dotyczy ka¿dego muzu³manina.
+{190555}{190602}Chcia³bym wiedzieæ gdzie jest mój brat...
+{190607}{190689}Sam powinien do mnie zadzwoniæ.
+{190856}{190905}Yo, przegrany Paki.
+{191131}{191205}Hej! Mam na imiê Abdul!
+{191217}{191253}Chcesz oberwaæ.
+{191305}{191350}Mo¿esz mi pokazywaæ palcem?|- Doœæ kolego.
+{191354}{191404}ChodŸ, poka¿e wszystkim. Jestem..
+{191408}{191448}ChodŸ poka¿ê.!
+{191460}{191496}Co siê patrzysz?
+{191959}{192039}Czasami walczê sama ze sob¹, wiêc...
+{192044}{192188}Bêdê was uczyæ mojej postawy,|nawet jeœli ona siê zmieni.
+{192221}{192333}Noszê to nie tylko z powodu religii,
+{192374}{192430}to te¿ czêœæ mnie.
+{192434}{192481}To ja.
+{192528}{192591}Khan by³ pokoju 22.
+{192599}{192642}Chcesz, byæ w tym samym pokoju?
+{192646}{192758}Tylko 25 dolarów ekstra,|bêdziesz czêœci¹ historii.
+{192764}{192842}Proszê zauwa¿yæ, nazywam siê Jitesh.
+{192848}{192901}I nie jest terroryst¹.
+{192919}{192986}Mamo, chce ci coœ powiedzieæ.
+{192996}{193057}Dziœ jestem dumny,|z hakerstwa.
+{193094}{193130}tak.. jad³em ju¿.
+{193134}{193183}Pos³uchaj|co mam do powiedzenia.
+{193392}{193533}Huragan Molly.. teraz|przemieszcza siê 125 mil na godzinê..
+{193537}{193583}..nawiedzi³|po³udniowe wybrze¿e.
+{193587}{193650}W³adze i|obwód po³udniowy zosta³ ostrze¿ony.
+{193654}{193716}Teraz porozmawiajmy z Alexem,|który jest na miejscu.
+{193720}{193747}Dziêkujê, Janice.
+{193751}{193787}Uwaga dla wszystkich pasa¿erów..
+{193791}{193869}E-52 autobus do Portland|opóŸni siê o 10 minut.
+{193873}{193944}Autobus E-52|Portland ma dziesiêæ minut opóŸnienia.
+{193948}{193986}Przepraszamy za ewentualne niedogodnoœci.
+{193997}{194038}Dostaliœmy œwie¿e wiadomoœci,
+{194042}{194111}Mamy wiadomoœæ, ¿e|huragan uderzy³ w Wilheminê, w stanie Georgia.
+{194115}{194177}l powtórzê, Wilhemina,|stan Georgia nawiedzony,,.
+{194183}{194236}Przez huragan Molly.
+{194244}{194315}W tym momencie nie|ma ¿adnych wskazówek co do..
+{194319}{194492}Mama Jenny.. Mama|Jenny idŸ do niej.
+{194851}{194959}Brat do mnie dzwoni³.
+{194963}{195051}Jest w drodze do Wilheminy,
+{195084}{195177}- Czy to w Georgi?|- Tak niedaleko.
+{195186}{195285}On chce siê spotkaæ z mam¹ Jenny.
+{196031}{196137}Mandira, spotkanie z|prezydentem musi poczekaæ.
+{196141}{196199}Jestem w Georgi...
+{196203}{196306}mama Jenny, i œmieszny Joel|maj¹ k³opoty...
+{196311}{196385}Wszêdzie pe³no wody.
+{196389}{196474}A ja zastanawiam siê,|jak mama Jenny bêdzie p³ywaæ...
+{196478}{196556}Jest trochê gruba.
+{197899}{197963}Rizvan. Mama Rizvan.
+{197974}{198067}Rizvan. Co ty tu robisz?
+{198076}{198232}Mama Jenny, jestem szczêœliwy,|Joel z bujn¹ czupryn¹ nie jest martwy.
+{198236}{198287}Jestem szczêœliwy.
+{198341}{198403}Dziêkujê, ¿e przyjecha³eœ, Rizvan.
+{198407}{198464}Ale nie powinno ciê tu byæ.|- Jestem szczêœliwy, ¿e jestem tutaj.
+{198468}{198516}Nie, trzeba iœæ.
+{198520}{198560}Nie, trzeba iœæ..|- Nie, nie, nie.
+{198564}{198623}Pos³uchaj mnie.|- Nie, nie, nie.
+{198627}{198664}Nie powinieneœ tu byæ.
+{198668}{198762}Tego nie mo¿na naprawiæ. Teraz idŸ.
+{199113}{199154}Mama, Rizvan.
+{199248}{199301}O, Bo¿e koœció³ siê rozwala.
+{199305}{199343}Idziemy na œmieræ.
+{199347}{199398}Koœció³ siê rozwala.
+{200604}{200628}Jest napisane w hadith...
+{200632}{200711}Bóg nie rozpoznaje ludzi po ich krwi|i kolorze, tylko po czynach.
+{200715}{200857}Jeœli to prawda, to dziêki Rizwanowi Khan|spo³eczeñstwo jest bli¿sze Bogu...
+{200907}{200959}Niedawno ten|cz³owiek by³ aresztowany..
+{200963}{201047}i torturowany|jako wrogi bojownik kraju.
+{201054}{201111}Zastanawiam siê, jak|rz¹dz¹cy nazwa³iby go..
+{201115}{201164}wrogiem walcz¹cych muzu³manów?
+{201168}{201242}Jak on bezinteresownie próbuje ratowaæ|mieszkañców Wilheminy.
+{201246}{201343}Niedawno ten cz³owiek by³ torturowany|i oskar¿ony o terroryzm.
+{201347}{201407}Dziœ czekamy na|reakcjê rz¹du..
+{201411}{201488}jak niestrudzenie|dok³ada wszelkich starañ, aby ratowaæ ¿ycie.
+{201492}{201532}Jeœli w³adze chc¹|znaleŸæ prawdziwych wrogów..
+{201536}{201582}...walcz¹cych w tym kraju.
+{201586}{201677}To znajd¹ go w smutku i szcz¹tkach Wilhemina.
+{201693}{201755}Teraz jest tysi¹ce kilometrów st¹d i zmienia œwiat.
+{201760}{201874}Ale pierwsze kroki zrobi³|Rizvan Khan w Wilhemina.
+{201913}{201994}Czy to nie nasz obowi¹zek aby to kontynuowaæ?
+{201998}{202052}Raj Burman, Star News.
+{202297}{202465}Proszê nie zabieraj mi dziecka.
+{202515}{202601}Ludzie tu cierpi¹ i s¹ bezradni.
+{202606}{202702}Chcia³bym ich uratowaæ,
+{202706}{202791}ale nie mam doœæ si³y.
+{202838}{202915}Mama Jenny ma racjê.
+{203088}{203176}Czekam na mi³osierdzie pana.
+{204841}{204885}Kilka obszarów dotkniêtych huraganem..
+{204889}{204939}..cierpi¹|Instytucje rz¹dowe s¹ bezczynne.
+{204943}{205039}Ma³e miasto w Georgii powoli staje na nogi.
+{205049}{205118}Ta grupa przynios³a coœ cenniejszego ni¿ pieni¹dze.
+{205122}{205166}Przynieœli siebie.
+{205170}{205220}Rz¹d Stanów Zjednoczonych|móg³ zapomnieæ o zalanych..
+{205224}{205264}...terenach Wilhemina,|w Georgii...
+{205268}{205318}...Ale jedne cz³owiek|odmówi³ zrobienia tego samego..
+{205322}{205364}....dla tych mieszkañców.
+{205368}{205428}Ten jeden cz³owiek nie|szczêdzi wysi³ków pomagaj¹c..
+{205432}{205516}...ludziom w Wilhemina.
+{205532}{205584}Patrz¹c na niego,|sta³ siê inspiracj¹..
+{205588}{205670}wielu Amerykanów przyby³o do Wilheminy..
+{205674}{205757}i chc¹ pomóc w odbudowie zniszczonego miasta.
+{205761}{205822}I to wszystko tylko|z powodu jednego cz³owieka..
+{205826}{205874}który nazywa siê Rizvan Khan..
+{205878}{205974}i który, mówi³,|nie jestem "terroryst¹"..
+{206230}{206272}Za przyk³adem Wilheminy....
+{206276}{206330}id¹ miasta|w ca³ym kraju.
+{206334}{206382}A gdy nasza armia|jest w lraku.
+{206386}{206428}odbuduj¹ te miasto..
+{206432}{206501}zwykli Amerykanie.
+{206505}{206585}A dzisiaj, nasz|goœæ specjalny z Wilheminy..
+{206589}{206641}mamy cz³owieka, który|puœci³ ko³o w ruch. Rizwan Kaan
+{206780}{206843}Kaan!|- Nie, nie... Khan...
+{206847}{206939}Tak jak akcent..
+{206970}{207045}Mo¿e nam pan powiedzieæ, dlaczego|chce siê spotkaæ z prezydentem?
+{207051}{207124}- Senatorze, musi pan spojrzeæ na te konta z kampani.|- PóŸniej.
+{207128}{207163}Chcê to obejrzeæ.
+{207178}{207239}Moja piêkna ¿ona, Mandira.
+{207253}{207418}To ona powiedzia³a: IdŸ i spotkaj siê z prezydentem Ameryki.
+{207428}{207505}To d³uga mêcz¹ca podró¿ Rizvan.|Co ciê trzyma³o przy tym postanowieniu?
+{207509}{207578}Buty pi³karskie mojego syna.
+{207582}{207714}Mój syn Sam, i jego najlepszy przyjaciel|Reese, oni kochali graæ w pi³kê.
+{207907}{207949}Przepraszam pani¹ Khan,|nie wiem co powiedzieæ.
+{207953}{208012}Ba³em siê.|Grozili mi.
+{208016}{208051}Przepraszam...
+{208055}{208116}Jest mi naprawdê bardzo przykro.
+{208120}{208251}Przepraszam.|- Przepraszam nie wystarczy.
+{208295}{208345}To nie wystarczy..
+{209166}{209232}Dziêkujê za|z³agodzenie kary.
+{209284}{209357}Nie robiê tego dla ciebie,|to dla twojej mamy..
+{209380}{209428}Mama nie wybaczy mi..
+{209457}{209522}Ona wybaczy. Jest mam¹.
+{210476}{210545}Mandira, tu Sarah.
+{210549}{210574}Dziêki...
+{210578}{210634}Dziêkujê za Reese.
+{210647}{210759}I modlê siê za|Sama niech spoczywa w spokoju..
+{210843}{210918}Nie krzycz na mê¿a.
+{210922}{210997}Nie traæ Rizwana.
+{211013}{211122}Przestañ siê obwiniaæ...|zapomnij o nienawiœci.
+{211961}{212007}Zakir, Hasina.
+{212011}{212051}Wyje¿d¿am, papa.
+{212055}{212122}Bhai dlaczego|odchodzisz tak póŸno w nocy?
+{212126}{212145}Ju¿ idê,
+{212149}{212193}Za trzy dni s¹ wybory.
+{212197}{212330}Przedtem muszê siê spotkaæ z prezydentem.
+{214205}{214316}Aresztowa³eœ doktora Rehman!|Jesteœ niewierny!
+{214332}{214378}To twoja kara.|Musisz umrzeæ!
+{214382}{214468}Islam ci nie wybaczy!
+{214476}{214510}Zostaw mnie!
+{214514}{214593}O Bo¿e!
+{214597}{214680}Stany Zjednoczone Ameryki|maj¹ nowego prezydenta.
+{214684}{214710}Doktorze, obudzi³ siê.
+{214714}{214761}Sprawdzê jego wnêtrznoœci
+{215670}{215778}W tym œwiecie s¹ 2 rodzaje ludzi.
+{215820}{215913}Zgin¹³ przez twoje nazwisko.
+{215963}{216007}Zostaw mnie w spokoju.
+{216014}{216053}IdŸ ju¿! W tej chwili!
+{216057}{216132}Wynoœ siê.
+{216188}{216241}Kiedy wrócê do, Mandiry?
+{217253}{217334}nie umar³em, Mandira.
+{217376}{217459}Nie, nie.
+{217522}{217607}Mo¿esz mnie przytuliæ, proszê?
+{217614}{217651}Proszê.
+{217847}{217928}Kocham ciê.|- Wiem.
+{217941}{217989}Ja te¿ ciê kocham.
+{218230}{218301}Dziœ prezydent odwiedzi zalany stan Georgii.
+{218326}{218424}Rizwan Khan zosta³ wypisany ze szpitala,|mo¿emy siê z nim zobaczyæ?
+{218430}{218570}Zdecydowa³, ¿e nie wróci do domu|póki nie spotka siê z prezydentem.
+{218655}{218743}Nie musisz tego robiæ.
+{218793}{218845}Muszê siê z nim spotkaæ.
+{218849}{218957}Mama mi powiedzia³a, ¿ebym nigdy|nie ³ama³ danego s³owa.
+{219061}{219153}Zadbam o to,|zrobiê wszystko..
+{219157}{219218}wracam do Georgii.
+{219251}{219278}Dziêkujê.
+{219303}{219347}Po wygraniu wyborów..
+{219351}{219422}prezydent|og³osi³ swoj¹ pierwsz¹ podró¿..
+{219426}{219476}og³osi³|specjalny pakiet pomocy..
+{219480}{219543}..dla|powodzian stanu Georgia.
+{219624}{219655}Po zaoferowaniu pomocy Georgii...
+{219659}{219703}Prezydent uda siê do Nowego Jorku aby...
+{219707}{219778}...wzi¹æ udzia³ w specjalnym zebraniu|"Organizacji Narodów Zjednoczonych".
+{219895}{219970}Cofnij siê, proszê opuœæ teren.|Proszê opuœciæ teren.
+{219974}{220018}Prezydencie. Proszê..
+{220022}{220047}To Rizvan Khan.
+{220051}{220101}Proszê wróæ.|- Chce siê spotkaæ z prezydentem.
+{220105}{220130}Prezydencie, proszê.
+{220134}{220210}Rizvan Khan, który by³ w|wiadomoœciach, w³o¿y³ tyle wysi³ku dla Wilheminy
+{220214}{220274}..jest obecnie w rezydencji gubernatora..
+{220320}{220391}Rizwan próbujê siê spotkaæ z prezydentem od d³u¿szego czasu.
+{220395}{220499}To smutne, ¿e Khan wci¹¿ nie mo¿e poznaæ prezydenta.
+{220509}{220568}Rizvan Khan|doœæ przygnêbiony w tej perspektywie.
+{220572}{220659}Jednak¿e wygl¹da na to, ¿e bêdzie|rozczarowany.
+{220672}{220722}Rozczarowana|grupa fanów Khana..
+{220726}{220784}..przygotowuje siê do odwrotu..
+{220828}{220876}S³uchaj, delegacja idzie.
+{220903}{220974}Powtórz proszê.|Delegacja idzie.
+{221649}{221695}A Rizvan Khan?|- Tak to ja.
+{221699}{221724}Tak.|- Tak.
+{221728}{221768}Prezydent chce go poznaæ.
+{222591}{222655}Salam maleikum..
+{222668}{222764}Rizvan Khan, dobry|i serdeczny.
+{222774}{222810}Jesteœ teraz w telewizji, wiêcej ode mnie.
+{222811}{222855}Mandira. On zna moje imiê.
+{222859}{222924}Ju¿ znasz, moje imiê.|- Tak, nie.
+{222928}{222966}Masz na imiê Khan.|- Tak.
+{222970}{223049}A nie jesteœ terroryst¹.|- O nie, nie nie jestem terroryst¹. Nie.
+{223053}{223151}A.. to jest mój syn.
+{223195}{223312}- On te¿ nie by³ terroryst¹. Mój syn.|- Wiem.
+{223316}{223361}Wiesz.
+{223386}{223439}- Przykro mi z powodu pani straty.|- Tak.
+{223443}{223482}Tak, dziêkujê.
+{223524}{223559}Jemu jest przykro.
+{223605}{223722}Wszyscy w tym œwiecie|mamy swój czas.
+{223730}{223864}Jestem zaszczycony, ¿e pozna³em|Rizvana Khan.
+{223934}{223989}Rizvan przypomnia³ nam..
+{224003}{224038}Sam..
+{224057}{224168}Khanowi uda³o siê to osi¹gn¹æ,|z mi³oœci do cz³owieczeñstwa..
+{224176}{224234}..a nam z|nienawiœci nigdy nie da siê osi¹gn¹æ...
+{224243}{224297}Przeze mnie siê rozdzieliliœmy.
+{224301}{224353}Ale dziœ z mi³oœci do niego...
+{224357}{224480}mo¿emy pamiêtaæ o tobie z now¹ nadziej¹.
+{224716}{224791}Nigdy go nie opuszczê.
+{224795}{224878}Bêdê go kocha³a
+{224882}{224957}Dla mnie, dla ciebie.
+{224978}{225039}Na zawsze.
+{225091}{225160}Coœ jeszcze, Rizvan?|- Tak.
+{225164}{225276}John Marshall, bezpieczeñstwo wewnêtrzne,|w San Francisco chcia³ przekazaæ: Jak siê masz.
+{225291}{225334}Jak siê masz?|- Jak siê masz.
+{225347}{225435}Gdy bezpieczeñstwo, bêdzie mia³o|jakieœ inne wiadomoœci, zadzwoñ.
+{225439}{225495}Dobrze, dobrze na|jaki numer?
+{225509}{225547}Dziêkujê panie prezydencie.|- Dziêkujê.
+{225551}{225601}Idziemy do domu?|- Tak, chodŸmy do domu.
+{225605}{225657}Wracajmy do domu. Wracajmy do domu.
+{225689}{225736}Dziêkujê.|- Do widzenia.
+{225745}{225811}Do widzenia.
+
